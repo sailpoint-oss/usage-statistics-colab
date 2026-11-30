@@ -3,7 +3,7 @@
 <!-- METRICS_START -->
 # Usage Statistics
     
-Last updated: 11/23/2026, 12:31:11 AM
+Last updated: 11/30/2026, 12:31:38 AM
 
 Below are stats from artifacts tracked across  and GitHub.
     
@@ -11,25 +11,26 @@ Below are stats from artifacts tracked across  and GitHub.
 
 | Repository | Stars | Forks | Watchers | Open Issues | Closed Issues | Total Issues | Release Downloads | Releases | Latest Release | Language |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| sailpoint-oss/colab-announcement-plugin | 4 | 0 | 0 | 0 | 0 | 0 | 331 | 5 | v3.1 | CSS |
 | sailpoint-oss/colab-ui-plugins | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | TypeScript |
 | sailpoint-oss/colab-iiq-launch-quicklink | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | JavaScript |
 | sailpoint-oss/colab-iiq-Application-Entitlements-Plugin | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | JavaScript |
-| sailpoint-oss/colab-saas-conn-sailpoint-identity-fusion | 7 | 9 | 4 | 0 | 5 | 5 | 173 | 14 | v2.1.9 | TypeScript |
+| sailpoint-oss/colab-saas-conn-sailpoint-identity-fusion | 7 | 9 | 4 | 0 | 5 | 5 | 174 | 14 | v2.1.9 | TypeScript |
 | sailpoint-oss/colab-cancelling-aging-access-requests | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | Python |
 | sailpoint-oss/colab-stunt-script | 4 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | N/A | Shell |
 | sailpoint-oss/colab-SailPoint-IIQ-on-Docker | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | TSQL |
 | sailpoint-oss/colab-IIQ-account-correlation-assistant-plugin | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | Java |
 | sailpoint-oss/colab-workflows | 21 | 24 | 5 | 0 | 0 | 0 | 0 | 0 | N/A | N/A |
 | sailpoint-oss/colab-valdate-population-plugin | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | N/A |
-| sailpoint-oss/colab-transforms | 2 | 12 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | N/A |
-| sailpoint-oss/colab-siem-plugin | 7 | 6 | 0 | 0 | 0 | 0 | 120 | 1 | v2.1.5 | CSS |
+| sailpoint-oss/colab-transforms | 2 | 11 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | N/A |
+| sailpoint-oss/colab-siem-plugin | 7 | 6 | 0 | 0 | 0 | 0 | 122 | 1 | v2.1.5 | CSS |
 | sailpoint-oss/colab-show-workgroup-member-plugin | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | Java |
 | sailpoint-oss/colab-sailpoint-zapier-integration | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | JavaScript |
 | sailpoint-oss/colab-sailpoint-rule-restriction-vs-code-plugin | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | TypeScript |
 | sailpoint-oss/colab-sailpoint-configuration-manager | 2 | 3 | 1 | 0 | 0 | 0 | 0 | 0 | N/A | PowerShell |
 | sailpoint-oss/colab-saas-customizer-entra-id-plus | 0 | 2 | 1 | 0 | 0 | 0 | 7 | 2 | v0.1.4 | TypeScript |
 | sailpoint-oss/colab-saas-conn-thomsonreuters-document-intelligence | 1 | 1 | 0 | 0 | 0 | 0 | 2 | 1 | v0.1.0 | TypeScript |
-| sailpoint-oss/colab-saas-conn-search-loopback | 0 | 2 | 1 | 0 | 0 | 0 | 6 | 1 | v0.1.0 | TypeScript |
+| sailpoint-oss/colab-saas-conn-search-loopback | 0 | 2 | 1 | 0 | 0 | 0 | 7 | 1 | v0.1.0 | TypeScript |
 | sailpoint-oss/colab-saas-conn-rambase-cloud-erp | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | v1.0 | TypeScript |
 | sailpoint-oss/colab-saas-conn-proxy-entitlements | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | v0.1.1 | TypeScript |
 | sailpoint-oss/colab-saas-conn-proofpoint | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | N/A |
@@ -39,23 +40,23 @@ Below are stats from artifacts tracked across  and GitHub.
 | sailpoint-oss/colab-saas-conn-pan-customer-service-portal | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | v1.0.0 | TypeScript |
 | sailpoint-oss/colab-saas-conn-outlook-out-of-office | 1 | 1 | 1 | 0 | 0 | 0 | 6 | 1 | v1.1.0 | TypeScript |
 | sailpoint-oss/colab-saas-conn-identitynow-orphan-accounts | 2 | 6 | 0 | 0 | 0 | 0 | 2 | 1 | v0.3.4 | TypeScript |
-| sailpoint-oss/colab-saas-conn-identitynow-management | 5 | 9 | 1 | 0 | 0 | 0 | 7 | 1 | v2.1.7 | TypeScript |
-| sailpoint-oss/colab-saas-conn-genetec-clearid | 2 | 1 | 0 | 1 | 0 | 1 | 12 | 2 | v1.2.1 | TypeScript |
-| sailpoint-oss/colab-saas-conn-delimited-file | 1 | 2 | 0 | 0 | 0 | 0 | 10 | 1 | v0.1.5 | TypeScript |
+| sailpoint-oss/colab-saas-conn-identitynow-management | 5 | 9 | 1 | 0 | 0 | 0 | 8 | 1 | v2.1.7 | TypeScript |
+| sailpoint-oss/colab-saas-conn-genetec-clearid | 2 | 1 | 0 | 1 | 0 | 1 | 13 | 2 | v1.2.1 | TypeScript |
+| sailpoint-oss/colab-saas-conn-delimited-file | 1 | 2 | 0 | 0 | 0 | 0 | 11 | 1 | v0.1.5 | TypeScript |
 | sailpoint-oss/colab-saas-conn-cyber-ark-rbac | 0 | 4 | 0 | 0 | 0 | 0 | 3 | 1 | v0.1.0 | TypeScript |
 | sailpoint-oss/colab-saas-conn-beyondtrust-representatives | 1 | 1 | 0 | 0 | 0 | 0 | 3 | 1 | v0.1.0 | TypeScript |
-| sailpoint-oss/colab-saas-conn-beyondtrust-privilege-management-cloud | 0 | 1 | 0 | 0 | 0 | 0 | 5 | 1 | v0.1.0 | TypeScript |
+| sailpoint-oss/colab-saas-conn-beyondtrust-privilege-management-cloud | 0 | 1 | 0 | 0 | 0 | 0 | 6 | 1 | v0.1.0 | TypeScript |
 | sailpoint-oss/colab-saas-conn-beyondtrust-pra | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | N/A |
 | sailpoint-oss/colab-saas-conn-beyondtrust-pmcloud-computers | 1 | 2 | 0 | 0 | 0 | 0 | 1 | 3 | v0.1.0 | TypeScript |
 | sailpoint-oss/colab-saas-conn-beyondtrust-epm | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | N/A |
 | sailpoint-oss/colab-saas-conn-attribute-generator | 1 | 1 | 0 | 3 | 0 | 3 | 8 | 2 | v0.2.5 | TypeScript |
-| sailpoint-oss/colab-saas-conn-access-management | 1 | 2 | 0 | 0 | 0 | 0 | 10 | 3 | v0.2.1 | TypeScript |
-| sailpoint-oss/colab-rules | 4 | 8 | 1 | 0 | 0 | 0 | 0 | 0 | N/A | N/A |
+| sailpoint-oss/colab-saas-conn-access-management | 1 | 2 | 0 | 0 | 0 | 0 | 11 | 3 | v0.2.1 | TypeScript |
+| sailpoint-oss/colab-rules | 4 | 7 | 1 | 0 | 0 | 0 | 0 | 0 | N/A | N/A |
 | sailpoint-oss/colab-reports | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | Java |
 | sailpoint-oss/colab-repo-template | 0 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | N/A | N/A |
 | sailpoint-oss/colab-provisioning-simulator-plugin | 2 | 1 | 0 | 8 | 3 | 11 | 26 | 3 | 1.2 | Java |
 | sailpoint-oss/colab-proofpoint-plugin | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | Java |
-| sailpoint-oss/colab-org-chart-plugin | 1 | 1 | 1 | 0 | 0 | 0 | 80 | 1 | 1.2.0 | TypeScript |
+| sailpoint-oss/colab-org-chart-plugin | 1 | 1 | 1 | 0 | 0 | 0 | 81 | 1 | 1.2.0 | TypeScript |
 | sailpoint-oss/colab-non-employee-risk-management-splunk-addon | 1 | 1 | 0 | 1 | 0 | 1 | 0 | 1 | v1.0.0 | Python |
 | sailpoint-oss/colab-neovim-isc-plugin | 2 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | N/A | TypeScript |
 | sailpoint-oss/colab-motd-plugin | 4 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | JavaScript |
@@ -64,7 +65,7 @@ Below are stats from artifacts tracked across  and GitHub.
 | sailpoint-oss/colab-isc-powershell-task-manager | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | PowerShell |
 | sailpoint-oss/colab-isc-extended-workflow-helper | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | Java |
 | sailpoint-oss/colab-isc-credential-cycling | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | C# |
-| sailpoint-oss/colab-isc-config-hub-history | 2 | 9 | 1 | 0 | 0 | 0 | 0 | 0 | N/A | JavaScript |
+| sailpoint-oss/colab-isc-config-hub-history | 2 | 10 | 1 | 0 | 0 | 0 | 0 | 0 | N/A | JavaScript |
 | sailpoint-oss/colab-isc-auto-loader | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | N/A |
 | sailpoint-oss/colab-isc-PsAttributeSyncValidator | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | N/A |
 | sailpoint-oss/colab-iiqda-plugin-intellij | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | Java |
@@ -72,71 +73,199 @@ Below are stats from artifacts tracked across  and GitHub.
 | sailpoint-oss/colab-iiq-roles-with-deleted-entitlements | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | N/A |
 | sailpoint-oss/colab-iiq-resilient-actions | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | N/A |
 | sailpoint-oss/colab-iiq-hbm-extension-template | 2 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | Java |
-| sailpoint-oss/colab-iiq-custom-loading-spinner | 0 | 1 | 0 | 0 | 0 | 0 | 8 | 1 | v1.0 | JavaScript |
+| sailpoint-oss/colab-iiq-custom-loading-spinner | 0 | 1 | 0 | 0 | 0 | 0 | 9 | 1 | v1.0 | JavaScript |
 | sailpoint-oss/colab-identitynow-azure-sentinel | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | Python |
 | sailpoint-oss/colab-identity-photos-plugin | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | N/A |
-| sailpoint-oss/colab-identity-details-tweaks-plugin | 3 | 2 | 0 | 0 | 0 | 0 | 13 | 2 | v2.0 | JavaScript |
+| sailpoint-oss/colab-identity-details-tweaks-plugin | 3 | 2 | 0 | 0 | 0 | 0 | 14 | 2 | v2.0 | JavaScript |
 | sailpoint-oss/colab-file-upload-utility-automation-scripts | 1 | 3 | 1 | 0 | 0 | 0 | 0 | 0 | N/A | PowerShell |
-| sailpoint-oss/colab-file-upload-utility | 6 | 7 | 1 | 3 | 2 | 5 | 2,374 | 2 | file-upload-utility-4.1.0 | Java |
-| sailpoint-oss/colab-events-dashboard-plugin | 0 | 1 | 0 | 0 | 0 | 0 | 41 | 1 | v1.0 | Java |
+| sailpoint-oss/colab-file-upload-utility | 6 | 7 | 1 | 3 | 2 | 5 | 2,382 | 2 | file-upload-utility-4.1.0 | Java |
+| sailpoint-oss/colab-events-dashboard-plugin | 0 | 1 | 0 | 0 | 0 | 0 | 42 | 1 | v1.0 | Java |
 | sailpoint-oss/colab-connector-configurations | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | N/A |
 | sailpoint-oss/colab-community-rest-api-plugin | 2 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | N/A | Java |
-| sailpoint-oss/colab-announcement-plugin | 4 | 0 | 0 | 0 | 0 | 0 | 316 | 5 | v3.1 | CSS |
-| **Total** | **108** | **192** | **27** | **20** | **11** | **31** | **3,237** | **58** | | |
+| **Total** | **108** | **191** | **27** | **20** | **11** | **31** | **3,273** | **58** | | |
 
 #### Repository Details:
 
+**sailpoint-oss/colab-announcement-plugin**:
+- Last Activity: 1 days ago
+- Repository Age: 1,054 days
+- Release Count: 5
+- Total Release Downloads: 331
+- Latest Release: v3.1
+- Latest Release Downloads: 156
+- Views: 31
+- Unique Visitors: 5
+- Clones: 39
+- Top Assets (by downloads):
+  - announcement_zip: 331
+- Format Breakdown:
+  - zip: 331
+
 **sailpoint-oss/colab-ui-plugins**:
-- Last Activity: 10 days ago
-- Repository Age: 66 days
+- Last Activity: 17 days ago
+- Repository Age: 73 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
-- Views: 66
-- Unique Visitors: 12
-- Clones: 36
+- Views: 47
+- Unique Visitors: 13
+- Clones: 21
 
 **sailpoint-oss/colab-iiq-launch-quicklink**:
-- Last Activity: 17 days ago
-- Repository Age: 143 days
+- Last Activity: 24 days ago
+- Repository Age: 150 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
-- Views: 3
+- Views: 11
+- Unique Visitors: 4
+- Clones: 38
+
+**sailpoint-oss/colab-iiq-Application-Entitlements-Plugin**:
+- Last Activity: 25 days ago
+- Repository Age: 108 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
+- Latest Release Downloads: 0
+- Views: 12
+- Unique Visitors: 6
+- Clones: 29
+
+**sailpoint-oss/colab-saas-conn-sailpoint-identity-fusion**:
+- Last Activity: 27 days ago
+- Repository Age: 971 days
+- Release Count: 14
+- Total Release Downloads: 174
+- Latest Release: v2.1.9
+- Latest Release Downloads: 15
+- Views: 79
+- Unique Visitors: 33
+- Clones: 141
+- Top Assets (by downloads):
+  - identity_zip: 174
+- Format Breakdown:
+  - zip: 174
+
+**sailpoint-oss/colab-cancelling-aging-access-requests**:
+- Last Activity: 38 days ago
+- Repository Age: 131 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
+- Latest Release Downloads: 0
+- Views: 1
+- Unique Visitors: 1
+- Clones: 11
+
+**sailpoint-oss/colab-stunt-script**:
+- Last Activity: 52 days ago
+- Repository Age: 1,159 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
+- Latest Release Downloads: 0
+- Views: 14
+- Unique Visitors: 10
+- Clones: 99
+
+**sailpoint-oss/colab-SailPoint-IIQ-on-Docker**:
+- Last Activity: 90 days ago
+- Repository Age: 184 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
+- Latest Release Downloads: 0
+- Views: 42
+- Unique Visitors: 8
+- Clones: 223
+
+**sailpoint-oss/colab-IIQ-account-correlation-assistant-plugin**:
+- Last Activity: 118 days ago
+- Repository Age: 179 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
+- Latest Release Downloads: 0
+- Views: 0
+- Unique Visitors: 0
+- Clones: 9
+
+**sailpoint-oss/colab-workflows**:
+- Last Activity: 163 days ago
+- Repository Age: 1,161 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
+- Latest Release Downloads: 0
+- Views: 156
+- Unique Visitors: 47
+- Clones: 29
+
+**sailpoint-oss/colab-valdate-population-plugin**:
+- Last Activity: 163 days ago
+- Repository Age: 846 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
+- Latest Release Downloads: 0
+- Views: 0
+- Unique Visitors: 0
+- Clones: 7
+
+**sailpoint-oss/colab-transforms**:
+- Last Activity: 163 days ago
+- Repository Age: 1,161 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
+- Latest Release Downloads: 0
+- Views: 26
+- Unique Visitors: 12
+- Clones: 18
+
+**sailpoint-oss/colab-siem-plugin**:
+- Last Activity: 163 days ago
+- Repository Age: 1,159 days
+- Release Count: 1
+- Total Release Downloads: 122
+- Latest Release: v2.1.5
+- Latest Release Downloads: 122
+- Views: 103
+- Unique Visitors: 35
+- Clones: 269
+- Top Assets (by downloads):
+  - siem_zip: 122
+- Format Breakdown:
+  - zip: 122
+
+**sailpoint-oss/colab-show-workgroup-member-plugin**:
+- Last Activity: 163 days ago
+- Repository Age: 671 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
+- Latest Release Downloads: 0
+- Views: 13
+- Unique Visitors: 2
+- Clones: 9
+
+**sailpoint-oss/colab-sailpoint-zapier-integration**:
+- Last Activity: 163 days ago
+- Repository Age: 1,160 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
+- Latest Release Downloads: 0
+- Views: 2
 - Unique Visitors: 2
 - Clones: 13
 
-**sailpoint-oss/colab-iiq-Application-Entitlements-Plugin**:
-- Last Activity: 18 days ago
-- Repository Age: 101 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 40
-- Unique Visitors: 10
-- Clones: 15
-
-**sailpoint-oss/colab-saas-conn-sailpoint-identity-fusion**:
-- Last Activity: 20 days ago
-- Repository Age: 964 days
-- Release Count: 14
-- Total Release Downloads: 173
-- Latest Release: v2.1.9
-- Latest Release Downloads: 15
-- Views: 150
-- Unique Visitors: 44
-- Clones: 47
-- Top Assets (by downloads):
-  - identity_zip: 173
-- Format Breakdown:
-  - zip: 173
-
-**sailpoint-oss/colab-cancelling-aging-access-requests**:
-- Last Activity: 31 days ago
-- Repository Age: 124 days
+**sailpoint-oss/colab-sailpoint-rule-restriction-vs-code-plugin**:
+- Last Activity: 163 days ago
+- Repository Age: 1,032 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
@@ -145,507 +274,393 @@ Below are stats from artifacts tracked across  and GitHub.
 - Unique Visitors: 1
 - Clones: 10
 
-**sailpoint-oss/colab-stunt-script**:
-- Last Activity: 45 days ago
-- Repository Age: 1,152 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 10
-- Unique Visitors: 7
-- Clones: 97
-
-**sailpoint-oss/colab-SailPoint-IIQ-on-Docker**:
-- Last Activity: 83 days ago
-- Repository Age: 177 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 39
-- Unique Visitors: 12
-- Clones: 37
-
-**sailpoint-oss/colab-IIQ-account-correlation-assistant-plugin**:
-- Last Activity: 111 days ago
-- Repository Age: 172 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 7
-- Unique Visitors: 2
-- Clones: 5
-
-**sailpoint-oss/colab-workflows**:
-- Last Activity: 156 days ago
-- Repository Age: 1,154 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 197
-- Unique Visitors: 53
-- Clones: 26
-
-**sailpoint-oss/colab-valdate-population-plugin**:
-- Last Activity: 156 days ago
-- Repository Age: 839 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 0
-- Unique Visitors: 0
-- Clones: 3
-
-**sailpoint-oss/colab-transforms**:
-- Last Activity: 156 days ago
-- Repository Age: 1,154 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 19
-- Unique Visitors: 10
-- Clones: 13
-
-**sailpoint-oss/colab-siem-plugin**:
-- Last Activity: 156 days ago
-- Repository Age: 1,152 days
-- Release Count: 1
-- Total Release Downloads: 120
-- Latest Release: v2.1.5
-- Latest Release Downloads: 120
-- Views: 74
-- Unique Visitors: 24
-- Clones: 8
-- Top Assets (by downloads):
-  - siem_zip: 120
-- Format Breakdown:
-  - zip: 120
-
-**sailpoint-oss/colab-show-workgroup-member-plugin**:
-- Last Activity: 156 days ago
-- Repository Age: 664 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 1
-- Unique Visitors: 1
-- Clones: 5
-
-**sailpoint-oss/colab-sailpoint-zapier-integration**:
-- Last Activity: 156 days ago
-- Repository Age: 1,153 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 2
-- Unique Visitors: 2
-- Clones: 12
-
-**sailpoint-oss/colab-sailpoint-rule-restriction-vs-code-plugin**:
-- Last Activity: 156 days ago
-- Repository Age: 1,025 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 0
-- Unique Visitors: 0
-- Clones: 4
-
 **sailpoint-oss/colab-sailpoint-configuration-manager**:
-- Last Activity: 156 days ago
-- Repository Age: 998 days
+- Last Activity: 163 days ago
+- Repository Age: 1,005 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
-- Views: 8
+- Views: 14
 - Unique Visitors: 3
-- Clones: 9
+- Clones: 32
 
 **sailpoint-oss/colab-saas-customizer-entra-id-plus**:
-- Last Activity: 156 days ago
-- Repository Age: 515 days
+- Last Activity: 163 days ago
+- Repository Age: 522 days
 - Release Count: 2
 - Total Release Downloads: 7
 - Latest Release: v0.1.4
 - Latest Release Downloads: 1
-- Views: 2
+- Views: 3
 - Unique Visitors: 2
-- Clones: 7
+- Clones: 16
 - Top Assets (by downloads):
   - entra_zip: 7
 - Format Breakdown:
   - zip: 7
 
 **sailpoint-oss/colab-saas-conn-thomsonreuters-document-intelligence**:
-- Last Activity: 156 days ago
-- Repository Age: 727 days
+- Last Activity: 163 days ago
+- Repository Age: 734 days
 - Release Count: 1
 - Total Release Downloads: 2
 - Latest Release: v0.1.0
 - Latest Release Downloads: 2
 - Views: 0
 - Unique Visitors: 0
-- Clones: 2
+- Clones: 11
 - Top Assets (by downloads):
   - colab_zip: 2
 - Format Breakdown:
   - zip: 2
 
 **sailpoint-oss/colab-saas-conn-search-loopback**:
-- Last Activity: 156 days ago
-- Repository Age: 668 days
+- Last Activity: 163 days ago
+- Repository Age: 675 days
 - Release Count: 1
-- Total Release Downloads: 6
+- Total Release Downloads: 7
 - Latest Release: v0.1.0
-- Latest Release Downloads: 6
-- Views: 1
-- Unique Visitors: 1
-- Clones: 7
+- Latest Release Downloads: 7
+- Views: 28
+- Unique Visitors: 4
+- Clones: 12
 - Top Assets (by downloads):
-  - saas_zip: 6
+  - saas_zip: 7
 - Format Breakdown:
-  - zip: 6
+  - zip: 7
 
 **sailpoint-oss/colab-saas-conn-rambase-cloud-erp**:
-- Last Activity: 156 days ago
-- Repository Age: 1,153 days
+- Last Activity: 163 days ago
+- Repository Age: 1,160 days
 - Release Count: 1
 - Total Release Downloads: 0
 - Latest Release: v1.0
 - Latest Release Downloads: 0
-- Views: 0
-- Unique Visitors: 0
-- Clones: 7
+- Views: 1
+- Unique Visitors: 1
+- Clones: 12
 - Top Assets (by downloads):
   - rambase_zip: 0
 - Format Breakdown:
   - zip: 0
 
 **sailpoint-oss/colab-saas-conn-proxy-entitlements**:
-- Last Activity: 156 days ago
-- Repository Age: 515 days
+- Last Activity: 163 days ago
+- Repository Age: 522 days
 - Release Count: 1
 - Total Release Downloads: 1
 - Latest Release: v0.1.1
 - Latest Release Downloads: 1
-- Views: 3
-- Unique Visitors: 3
-- Clones: 7
+- Views: 45
+- Unique Visitors: 5
+- Clones: 12
 - Top Assets (by downloads):
   - proxy_zip: 1
 - Format Breakdown:
   - zip: 1
 
 **sailpoint-oss/colab-saas-conn-proofpoint**:
-- Last Activity: 156 days ago
-- Repository Age: 1,152 days
+- Last Activity: 163 days ago
+- Repository Age: 1,159 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
 - Views: 0
 - Unique Visitors: 0
-- Clones: 5
+- Clones: 9
 
 **sailpoint-oss/colab-saas-conn-prisma-sase**:
-- Last Activity: 156 days ago
-- Repository Age: 849 days
+- Last Activity: 163 days ago
+- Repository Age: 856 days
 - Release Count: 1
 - Total Release Downloads: 2
 - Latest Release: v1.0.0
 - Latest Release Downloads: 2
-- Views: 2
-- Unique Visitors: 2
-- Clones: 10
+- Views: 3
+- Unique Visitors: 3
+- Clones: 13
 - Top Assets (by downloads):
   - prisma_zip: 2
 - Format Breakdown:
   - zip: 2
 
 **sailpoint-oss/colab-saas-conn-peloton-platform**:
-- Last Activity: 156 days ago
-- Repository Age: 572 days
+- Last Activity: 163 days ago
+- Repository Age: 579 days
 - Release Count: 1
 - Total Release Downloads: 0
 - Latest Release: v0.1.0
 - Latest Release Downloads: 0
 - Views: 0
 - Unique Visitors: 0
-- Clones: 7
+- Clones: 10
 - Top Assets (by downloads):
   - colab_zip: 0
 - Format Breakdown:
   - zip: 0
 
 **sailpoint-oss/colab-saas-conn-peloton-landview**:
-- Last Activity: 156 days ago
-- Repository Age: 975 days
+- Last Activity: 163 days ago
+- Repository Age: 982 days
 - Release Count: 1
 - Total Release Downloads: 1
 - Latest Release: v0.2.0
 - Latest Release Downloads: 1
 - Views: 1
 - Unique Visitors: 1
-- Clones: 6
+- Clones: 8
 - Top Assets (by downloads):
   - colab_zip: 1
 - Format Breakdown:
   - zip: 1
 
 **sailpoint-oss/colab-saas-conn-pan-customer-service-portal**:
-- Last Activity: 156 days ago
-- Repository Age: 849 days
+- Last Activity: 163 days ago
+- Repository Age: 856 days
 - Release Count: 1
 - Total Release Downloads: 0
 - Latest Release: v1.0.0
 - Latest Release Downloads: 0
 - Views: 0
 - Unique Visitors: 0
-- Clones: 8
+- Clones: 9
 - Top Assets (by downloads):
   - saas_zip: 0
 - Format Breakdown:
   - zip: 0
 
 **sailpoint-oss/colab-saas-conn-outlook-out-of-office**:
-- Last Activity: 156 days ago
-- Repository Age: 1,103 days
+- Last Activity: 163 days ago
+- Repository Age: 1,110 days
 - Release Count: 1
 - Total Release Downloads: 6
 - Latest Release: v1.1.0
 - Latest Release Downloads: 6
 - Views: 7
-- Unique Visitors: 2
-- Clones: 6
+- Unique Visitors: 1
+- Clones: 10
 - Top Assets (by downloads):
   - outlook_zip: 6
 - Format Breakdown:
   - zip: 6
 
 **sailpoint-oss/colab-saas-conn-identitynow-orphan-accounts**:
-- Last Activity: 156 days ago
-- Repository Age: 1,152 days
+- Last Activity: 163 days ago
+- Repository Age: 1,159 days
 - Release Count: 1
 - Total Release Downloads: 2
 - Latest Release: v0.3.4
 - Latest Release Downloads: 2
-- Views: 17
-- Unique Visitors: 5
-- Clones: 11
+- Views: 16
+- Unique Visitors: 3
+- Clones: 14
 - Top Assets (by downloads):
   - orphan_zip: 2
 - Format Breakdown:
   - zip: 2
 
 **sailpoint-oss/colab-saas-conn-identitynow-management**:
-- Last Activity: 156 days ago
-- Repository Age: 1,153 days
+- Last Activity: 163 days ago
+- Repository Age: 1,160 days
 - Release Count: 1
-- Total Release Downloads: 7
+- Total Release Downloads: 8
 - Latest Release: v2.1.7
-- Latest Release Downloads: 7
-- Views: 21
-- Unique Visitors: 7
-- Clones: 11
+- Latest Release Downloads: 8
+- Views: 7
+- Unique Visitors: 4
+- Clones: 15
 - Top Assets (by downloads):
-  - identitynowmanagement_zip: 7
+  - identitynowmanagement_zip: 8
 - Format Breakdown:
-  - zip: 7
+  - zip: 8
 
 **sailpoint-oss/colab-saas-conn-genetec-clearid**:
-- Last Activity: 156 days ago
-- Repository Age: 1,152 days
+- Last Activity: 163 days ago
+- Repository Age: 1,159 days
 - Release Count: 2
-- Total Release Downloads: 12
+- Total Release Downloads: 13
 - Latest Release: v1.2.1
-- Latest Release Downloads: 12
-- Views: 19
-- Unique Visitors: 6
-- Clones: 18
+- Latest Release Downloads: 13
+- Views: 8
+- Unique Visitors: 5
+- Clones: 21
 - Top Assets (by downloads):
-  - clearid_zip: 12
+  - clearid_zip: 13
 - Format Breakdown:
-  - zip: 12
+  - zip: 13
 
 **sailpoint-oss/colab-saas-conn-delimited-file**:
-- Last Activity: 156 days ago
-- Repository Age: 849 days
+- Last Activity: 163 days ago
+- Repository Age: 856 days
 - Release Count: 1
-- Total Release Downloads: 10
+- Total Release Downloads: 11
 - Latest Release: v0.1.5
-- Latest Release Downloads: 10
-- Views: 0
-- Unique Visitors: 0
-- Clones: 8
+- Latest Release Downloads: 11
+- Views: 4
+- Unique Visitors: 2
+- Clones: 27
 - Top Assets (by downloads):
-  - isc_zip: 10
+  - isc_zip: 11
 - Format Breakdown:
-  - zip: 10
+  - zip: 11
 
 **sailpoint-oss/colab-saas-conn-cyber-ark-rbac**:
-- Last Activity: 156 days ago
-- Repository Age: 636 days
+- Last Activity: 163 days ago
+- Repository Age: 643 days
 - Release Count: 1
 - Total Release Downloads: 3
 - Latest Release: v0.1.0
 - Latest Release Downloads: 3
-- Views: 2
-- Unique Visitors: 1
-- Clones: 8
+- Views: 4
+- Unique Visitors: 2
+- Clones: 12
 - Top Assets (by downloads):
   - colab_zip: 3
 - Format Breakdown:
   - zip: 3
 
 **sailpoint-oss/colab-saas-conn-beyondtrust-representatives**:
-- Last Activity: 156 days ago
-- Repository Age: 1,027 days
+- Last Activity: 163 days ago
+- Repository Age: 1,034 days
 - Release Count: 1
 - Total Release Downloads: 3
 - Latest Release: v0.1.0
 - Latest Release Downloads: 3
-- Views: 5
-- Unique Visitors: 3
-- Clones: 24
+- Views: 2
+- Unique Visitors: 2
+- Clones: 44
 - Top Assets (by downloads):
   - beyondtrust_zip: 3
 - Format Breakdown:
   - zip: 3
 
 **sailpoint-oss/colab-saas-conn-beyondtrust-privilege-management-cloud**:
-- Last Activity: 156 days ago
-- Repository Age: 1,027 days
+- Last Activity: 163 days ago
+- Repository Age: 1,034 days
 - Release Count: 1
-- Total Release Downloads: 5
+- Total Release Downloads: 6
 - Latest Release: v0.1.0
-- Latest Release Downloads: 5
-- Views: 24
-- Unique Visitors: 4
-- Clones: 8
+- Latest Release Downloads: 6
+- Views: 25
+- Unique Visitors: 5
+- Clones: 12
 - Top Assets (by downloads):
-  - beyondtrust_zip: 5
+  - beyondtrust_zip: 6
 - Format Breakdown:
-  - zip: 5
+  - zip: 6
 
 **sailpoint-oss/colab-saas-conn-beyondtrust-pra**:
-- Last Activity: 156 days ago
-- Repository Age: 1,153 days
+- Last Activity: 163 days ago
+- Repository Age: 1,160 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
 - Views: 1
 - Unique Visitors: 1
-- Clones: 9
+- Clones: 12
 
 **sailpoint-oss/colab-saas-conn-beyondtrust-pmcloud-computers**:
-- Last Activity: 156 days ago
-- Repository Age: 1,027 days
+- Last Activity: 163 days ago
+- Repository Age: 1,034 days
 - Release Count: 3
 - Total Release Downloads: 1
 - Latest Release: v0.1.0
 - Latest Release Downloads: 1
 - Views: 5
 - Unique Visitors: 2
-- Clones: 8
+- Clones: 12
 - Top Assets (by downloads):
   - beyondtrust_zip: 1
 - Format Breakdown:
   - zip: 1
 
 **sailpoint-oss/colab-saas-conn-beyondtrust-epm**:
-- Last Activity: 156 days ago
-- Repository Age: 1,153 days
+- Last Activity: 163 days ago
+- Repository Age: 1,160 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
 - Views: 2
 - Unique Visitors: 1
-- Clones: 6
+- Clones: 11
 
 **sailpoint-oss/colab-saas-conn-attribute-generator**:
-- Last Activity: 156 days ago
-- Repository Age: 515 days
+- Last Activity: 163 days ago
+- Repository Age: 522 days
 - Release Count: 2
 - Total Release Downloads: 8
 - Latest Release: v0.2.5
 - Latest Release Downloads: 8
 - Views: 6
 - Unique Visitors: 3
-- Clones: 3
+- Clones: 13
 - Top Assets (by downloads):
   - attribute_zip: 8
 - Format Breakdown:
   - zip: 8
 
 **sailpoint-oss/colab-saas-conn-access-management**:
-- Last Activity: 156 days ago
-- Repository Age: 515 days
+- Last Activity: 163 days ago
+- Repository Age: 522 days
 - Release Count: 3
-- Total Release Downloads: 10
+- Total Release Downloads: 11
 - Latest Release: v0.2.1
 - Latest Release Downloads: 3
-- Views: 5
-- Unique Visitors: 5
-- Clones: 5
+- Views: 11
+- Unique Visitors: 3
+- Clones: 15
 - Top Assets (by downloads):
-  - access_zip: 10
+  - access_zip: 11
 - Format Breakdown:
-  - zip: 10
+  - zip: 11
 
 **sailpoint-oss/colab-rules**:
-- Last Activity: 156 days ago
-- Repository Age: 1,154 days
+- Last Activity: 163 days ago
+- Repository Age: 1,161 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
-- Views: 102
-- Unique Visitors: 41
-- Clones: 15
+- Views: 99
+- Unique Visitors: 40
+- Clones: 23
 
 **sailpoint-oss/colab-reports**:
-- Last Activity: 156 days ago
-- Repository Age: 1,112 days
+- Last Activity: 163 days ago
+- Repository Age: 1,119 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
-- Views: 43
+- Views: 25
 - Unique Visitors: 4
-- Clones: 5
+- Clones: 22
 
 **sailpoint-oss/colab-repo-template**:
-- Last Activity: 156 days ago
-- Repository Age: 1,580 days
+- Last Activity: 163 days ago
+- Repository Age: 1,587 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
-- Views: 1
-- Unique Visitors: 1
-- Clones: 6
+- Views: 4
+- Unique Visitors: 3
+- Clones: 11
 
 **sailpoint-oss/colab-provisioning-simulator-plugin**:
-- Last Activity: 156 days ago
-- Repository Age: 928 days
+- Last Activity: 163 days ago
+- Repository Age: 935 days
 - Release Count: 3
 - Total Release Downloads: 26
 - Latest Release: 1.2
 - Latest Release Downloads: 23
-- Views: 26
-- Unique Visitors: 5
-- Clones: 22
+- Views: 27
+- Unique Visitors: 6
+- Clones: 160
 - Top Assets (by downloads):
   - colab: 13
   - colab_zip: 11
@@ -654,78 +669,78 @@ Below are stats from artifacts tracked across  and GitHub.
   - zip: 11
 
 **sailpoint-oss/colab-proofpoint-plugin**:
-- Last Activity: 156 days ago
-- Repository Age: 1,152 days
+- Last Activity: 163 days ago
+- Repository Age: 1,159 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
-- Views: 1
-- Unique Visitors: 1
-- Clones: 5
+- Views: 2
+- Unique Visitors: 2
+- Clones: 9
 
 **sailpoint-oss/colab-org-chart-plugin**:
-- Last Activity: 156 days ago
-- Repository Age: 886 days
+- Last Activity: 163 days ago
+- Repository Age: 893 days
 - Release Count: 1
-- Total Release Downloads: 80
+- Total Release Downloads: 81
 - Latest Release: 1.2.0
-- Latest Release Downloads: 80
-- Views: 14
+- Latest Release Downloads: 81
+- Views: 12
 - Unique Visitors: 5
-- Clones: 7
+- Clones: 107
 - Top Assets (by downloads):
-  - orgchartplugin_zip: 80
+  - orgchartplugin_zip: 81
 - Format Breakdown:
-  - zip: 80
+  - zip: 81
 
 **sailpoint-oss/colab-non-employee-risk-management-splunk-addon**:
-- Last Activity: 156 days ago
-- Repository Age: 730 days
+- Last Activity: 163 days ago
+- Repository Age: 737 days
 - Release Count: 1
 - Total Release Downloads: 0
 - Latest Release: v1.0.0
 - Latest Release Downloads: 0
 - Views: 1
 - Unique Visitors: 1
-- Clones: 6
+- Clones: 17
 
 **sailpoint-oss/colab-neovim-isc-plugin**:
-- Last Activity: 156 days ago
-- Repository Age: 255 days
+- Last Activity: 163 days ago
+- Repository Age: 262 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
-- Views: 8
-- Unique Visitors: 3
-- Clones: 11
+- Views: 1
+- Unique Visitors: 1
+- Clones: 15
 
 **sailpoint-oss/colab-motd-plugin**:
-- Last Activity: 156 days ago
-- Repository Age: 941 days
+- Last Activity: 163 days ago
+- Repository Age: 948 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
-- Views: 110
-- Unique Visitors: 8
-- Clones: 26
+- Views: 167
+- Unique Visitors: 11
+- Clones: 129
 
 **sailpoint-oss/colab-log-level-modifier-plugin**:
-- Last Activity: 156 days ago
-- Repository Age: 829 days
+- Last Activity: 163 days ago
+- Repository Age: 836 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
-- Views: 26
-- Unique Visitors: 2
-- Clones: 10
+- Views: 2
+- Unique Visitors: 1
+- Clones: 35
 
 **sailpoint-oss/colab-isc-role-criteria-manager**:
-- Last Activity: 156 days ago
-- Repository Age: 174 days
+- Last Activity: 163 days ago
+- Repository Age: 181 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
@@ -735,144 +750,63 @@ Below are stats from artifacts tracked across  and GitHub.
 - Clones: 8
 
 **sailpoint-oss/colab-isc-powershell-task-manager**:
-- Last Activity: 156 days ago
-- Repository Age: 773 days
+- Last Activity: 163 days ago
+- Repository Age: 780 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
-- Views: 3
+- Views: 4
 - Unique Visitors: 1
-- Clones: 8
-
-**sailpoint-oss/colab-isc-extended-workflow-helper**:
-- Last Activity: 156 days ago
-- Repository Age: 430 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 8
-- Unique Visitors: 4
 - Clones: 9
 
-**sailpoint-oss/colab-isc-credential-cycling**:
-- Last Activity: 156 days ago
-- Repository Age: 842 days
+**sailpoint-oss/colab-isc-extended-workflow-helper**:
+- Last Activity: 163 days ago
+- Repository Age: 437 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
-- Views: 9
+- Views: 2
 - Unique Visitors: 2
+- Clones: 12
+
+**sailpoint-oss/colab-isc-credential-cycling**:
+- Last Activity: 163 days ago
+- Repository Age: 849 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
+- Latest Release Downloads: 0
+- Views: 13
+- Unique Visitors: 3
 - Clones: 9
 
 **sailpoint-oss/colab-isc-config-hub-history**:
-- Last Activity: 156 days ago
-- Repository Age: 234 days
+- Last Activity: 163 days ago
+- Repository Age: 241 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
-- Views: 167
-- Unique Visitors: 43
-- Clones: 17
+- Views: 174
+- Unique Visitors: 26
+- Clones: 28
 
 **sailpoint-oss/colab-isc-auto-loader**:
-- Last Activity: 156 days ago
-- Repository Age: 712 days
+- Last Activity: 163 days ago
+- Repository Age: 719 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
 - Views: 2
 - Unique Visitors: 2
-- Clones: 4
+- Clones: 19
 
 **sailpoint-oss/colab-isc-PsAttributeSyncValidator**:
-- Last Activity: 156 days ago
-- Repository Age: 538 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 0
-- Unique Visitors: 0
-- Clones: 4
-
-**sailpoint-oss/colab-iiqda-plugin-intellij**:
-- Last Activity: 156 days ago
-- Repository Age: 886 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 36
-- Unique Visitors: 6
-- Clones: 7
-
-**sailpoint-oss/colab-iiqda**:
-- Last Activity: 156 days ago
-- Repository Age: 1,154 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 38
-- Unique Visitors: 23
-- Clones: 25
-
-**sailpoint-oss/colab-iiq-roles-with-deleted-entitlements**:
-- Last Activity: 156 days ago
-- Repository Age: 443 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 0
-- Unique Visitors: 0
-- Clones: 6
-
-**sailpoint-oss/colab-iiq-resilient-actions**:
-- Last Activity: 156 days ago
-- Repository Age: 528 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 0
-- Unique Visitors: 0
-- Clones: 1
-
-**sailpoint-oss/colab-iiq-hbm-extension-template**:
-- Last Activity: 156 days ago
-- Repository Age: 942 days
-- Release Count: 0
-- Total Release Downloads: 0
-- Latest Release: N/A
-- Latest Release Downloads: 0
-- Views: 2
-- Unique Visitors: 2
-- Clones: 7
-
-**sailpoint-oss/colab-iiq-custom-loading-spinner**:
-- Last Activity: 156 days ago
-- Repository Age: 684 days
-- Release Count: 1
-- Total Release Downloads: 8
-- Latest Release: v1.0
-- Latest Release Downloads: 8
-- Views: 0
-- Unique Visitors: 0
-- Clones: 7
-- Top Assets (by downloads):
-  - custom_zip: 8
-- Format Breakdown:
-  - zip: 8
-
-**sailpoint-oss/colab-identitynow-azure-sentinel**:
-- Last Activity: 156 days ago
-- Repository Age: 1,146 days
+- Last Activity: 163 days ago
+- Repository Age: 545 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
@@ -881,110 +815,179 @@ Below are stats from artifacts tracked across  and GitHub.
 - Unique Visitors: 0
 - Clones: 8
 
-**sailpoint-oss/colab-identity-photos-plugin**:
-- Last Activity: 156 days ago
-- Repository Age: 839 days
+**sailpoint-oss/colab-iiqda-plugin-intellij**:
+- Last Activity: 163 days ago
+- Repository Age: 893 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
+- Latest Release Downloads: 0
+- Views: 16
+- Unique Visitors: 4
+- Clones: 9
+
+**sailpoint-oss/colab-iiqda**:
+- Last Activity: 163 days ago
+- Repository Age: 1,161 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
+- Latest Release Downloads: 0
+- Views: 34
+- Unique Visitors: 19
+- Clones: 233
+
+**sailpoint-oss/colab-iiq-roles-with-deleted-entitlements**:
+- Last Activity: 163 days ago
+- Repository Age: 450 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
 - Views: 0
 - Unique Visitors: 0
-- Clones: 4
+- Clones: 15
 
-**sailpoint-oss/colab-identity-details-tweaks-plugin**:
-- Last Activity: 156 days ago
-- Repository Age: 1,011 days
-- Release Count: 2
-- Total Release Downloads: 13
-- Latest Release: v2.0
+**sailpoint-oss/colab-iiq-resilient-actions**:
+- Last Activity: 163 days ago
+- Repository Age: 535 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
+- Latest Release Downloads: 0
+- Views: 0
+- Unique Visitors: 0
+- Clones: 10
+
+**sailpoint-oss/colab-iiq-hbm-extension-template**:
+- Last Activity: 163 days ago
+- Repository Age: 949 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
 - Latest Release Downloads: 0
 - Views: 2
 - Unique Visitors: 2
-- Clones: 9
-- Top Assets (by downloads):
-  - identitydetailstweaks_zip: 13
-- Format Breakdown:
-  - zip: 13
+- Clones: 10
 
-**sailpoint-oss/colab-file-upload-utility-automation-scripts**:
-- Last Activity: 156 days ago
-- Repository Age: 794 days
+**sailpoint-oss/colab-iiq-custom-loading-spinner**:
+- Last Activity: 163 days ago
+- Repository Age: 691 days
+- Release Count: 1
+- Total Release Downloads: 9
+- Latest Release: v1.0
+- Latest Release Downloads: 9
+- Views: 0
+- Unique Visitors: 0
+- Clones: 10
+- Top Assets (by downloads):
+  - custom_zip: 9
+- Format Breakdown:
+  - zip: 9
+
+**sailpoint-oss/colab-identitynow-azure-sentinel**:
+- Last Activity: 163 days ago
+- Repository Age: 1,153 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
+- Latest Release Downloads: 0
+- Views: 2
+- Unique Visitors: 2
+- Clones: 12
+
+**sailpoint-oss/colab-identity-photos-plugin**:
+- Last Activity: 163 days ago
+- Repository Age: 846 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
 - Views: 0
 - Unique Visitors: 0
-- Clones: 7
+- Clones: 16
 
-**sailpoint-oss/colab-file-upload-utility**:
-- Last Activity: 156 days ago
-- Repository Age: 1,153 days
+**sailpoint-oss/colab-identity-details-tweaks-plugin**:
+- Last Activity: 163 days ago
+- Repository Age: 1,018 days
 - Release Count: 2
-- Total Release Downloads: 2,374
-- Latest Release: file-upload-utility-4.1.0
-- Latest Release Downloads: 1,574
-- Views: 64
-- Unique Visitors: 30
-- Clones: 18
-- Top Assets (by downloads):
-  - sailpoint: 2,374
-
-**sailpoint-oss/colab-events-dashboard-plugin**:
-- Last Activity: 156 days ago
-- Repository Age: 515 days
-- Release Count: 1
-- Total Release Downloads: 41
-- Latest Release: v1.0
-- Latest Release Downloads: 41
+- Total Release Downloads: 14
+- Latest Release: v2.0
+- Latest Release Downloads: 0
 - Views: 0
 - Unique Visitors: 0
-- Clones: 2
+- Clones: 12
 - Top Assets (by downloads):
-  - eventsdashboardplugin_zip: 41
+  - identitydetailstweaks_zip: 14
 - Format Breakdown:
-  - zip: 41
+  - zip: 14
+
+**sailpoint-oss/colab-file-upload-utility-automation-scripts**:
+- Last Activity: 163 days ago
+- Repository Age: 801 days
+- Release Count: 0
+- Total Release Downloads: 0
+- Latest Release: N/A
+- Latest Release Downloads: 0
+- Views: 16
+- Unique Visitors: 1
+- Clones: 26
+
+**sailpoint-oss/colab-file-upload-utility**:
+- Last Activity: 163 days ago
+- Repository Age: 1,160 days
+- Release Count: 2
+- Total Release Downloads: 2,382
+- Latest Release: file-upload-utility-4.1.0
+- Latest Release Downloads: 1,581
+- Views: 63
+- Unique Visitors: 31
+- Clones: 26
+- Top Assets (by downloads):
+  - sailpoint: 2,382
+
+**sailpoint-oss/colab-events-dashboard-plugin**:
+- Last Activity: 163 days ago
+- Repository Age: 522 days
+- Release Count: 1
+- Total Release Downloads: 42
+- Latest Release: v1.0
+- Latest Release Downloads: 42
+- Views: 0
+- Unique Visitors: 0
+- Clones: 9
+- Top Assets (by downloads):
+  - eventsdashboardplugin_zip: 42
+- Format Breakdown:
+  - zip: 42
 
 **sailpoint-oss/colab-connector-configurations**:
-- Last Activity: 156 days ago
-- Repository Age: 886 days
+- Last Activity: 163 days ago
+- Repository Age: 893 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
 - Views: 5
 - Unique Visitors: 1
-- Clones: 5
+- Clones: 18
 
 **sailpoint-oss/colab-community-rest-api-plugin**:
-- Last Activity: 156 days ago
-- Repository Age: 886 days
+- Last Activity: 163 days ago
+- Repository Age: 893 days
 - Release Count: 0
 - Total Release Downloads: 0
 - Latest Release: N/A
 - Latest Release Downloads: 0
-- Views: 32
-- Unique Visitors: 7
-- Clones: 12
-
-**sailpoint-oss/colab-announcement-plugin**:
-- Last Activity: 156 days ago
-- Repository Age: 1,047 days
-- Release Count: 5
-- Total Release Downloads: 316
-- Latest Release: v3.1
-- Latest Release Downloads: 155
-- Views: 2
-- Unique Visitors: 2
-- Clones: 5
-- Top Assets (by downloads):
-  - announcement_zip: 316
-- Format Breakdown:
-  - zip: 316
+- Views: 44
+- Unique Visitors: 12
+- Clones: 98
 
 
 
+![./charts/github/sailpoint-oss-colab-announcement-plugin-release-downloads.svg](./charts/github/sailpoint-oss-colab-announcement-plugin-release-downloads.svg)
+![./charts/github/sailpoint-oss-colab-announcement-plugin-cumulative-release-downloads.svg](./charts/github/sailpoint-oss-colab-announcement-plugin-cumulative-release-downloads.svg)
+![./charts/github/sailpoint-oss-colab-announcement-plugin-trend-format.svg](./charts/github/sailpoint-oss-colab-announcement-plugin-trend-format.svg)
 ![./charts/github/sailpoint-oss-colab-saas-conn-sailpoint-identity-fusion-release-downloads.svg](./charts/github/sailpoint-oss-colab-saas-conn-sailpoint-identity-fusion-release-downloads.svg)
 ![./charts/github/sailpoint-oss-colab-saas-conn-sailpoint-identity-fusion-cumulative-release-downloads.svg](./charts/github/sailpoint-oss-colab-saas-conn-sailpoint-identity-fusion-cumulative-release-downloads.svg)
 ![./charts/github/sailpoint-oss-colab-saas-conn-sailpoint-identity-fusion-trend-format.svg](./charts/github/sailpoint-oss-colab-saas-conn-sailpoint-identity-fusion-trend-format.svg)
@@ -1070,9 +1073,6 @@ Below are stats from artifacts tracked across  and GitHub.
 ![./charts/github/sailpoint-oss-colab-events-dashboard-plugin-release-downloads.svg](./charts/github/sailpoint-oss-colab-events-dashboard-plugin-release-downloads.svg)
 ![./charts/github/sailpoint-oss-colab-events-dashboard-plugin-cumulative-release-downloads.svg](./charts/github/sailpoint-oss-colab-events-dashboard-plugin-cumulative-release-downloads.svg)
 ![./charts/github/sailpoint-oss-colab-events-dashboard-plugin-trend-format.svg](./charts/github/sailpoint-oss-colab-events-dashboard-plugin-trend-format.svg)
-![./charts/github/sailpoint-oss-colab-announcement-plugin-release-downloads.svg](./charts/github/sailpoint-oss-colab-announcement-plugin-release-downloads.svg)
-![./charts/github/sailpoint-oss-colab-announcement-plugin-cumulative-release-downloads.svg](./charts/github/sailpoint-oss-colab-announcement-plugin-cumulative-release-downloads.svg)
-![./charts/github/sailpoint-oss-colab-announcement-plugin-trend-format.svg](./charts/github/sailpoint-oss-colab-announcement-plugin-trend-format.svg)
 
 
 <!-- METRICS_END -->

@@ -1,8 +1,125 @@
 [
   {
     "platform": "GitHub",
+    "name": "sailpoint-oss/colab-announcement-plugin",
+    "timestamp": "2026-11-30T00:31:35.231Z",
+    "metrics": {
+      "stars": 4,
+      "forks": 0,
+      "watchers": 0,
+      "totalIssues": 0,
+      "openIssues": 0,
+      "closedIssues": 0,
+      "language": "CSS",
+      "size": 446,
+      "repositoryAge": 1054,
+      "lastActivity": 1,
+      "releaseCount": 5,
+      "totalReleaseDownloads": 331,
+      "latestReleaseDownloads": 156,
+      "viewsCount": 31,
+      "uniqueVisitors": 5,
+      "latestRelease": "v3.1",
+      "clonesCount": 39,
+      "topics": 0,
+      "license": "MIT License",
+      "defaultBranch": "main",
+      "downloadsTotal": 331,
+      "downloadRange": [
+        {
+          "day": "2024-01-11T16:01:07Z",
+          "downloads": 9,
+          "tagName": "v1.0"
+        },
+        {
+          "day": "2024-01-12T06:50:11Z",
+          "downloads": 11,
+          "tagName": "v1.0.1"
+        },
+        {
+          "day": "2024-01-25T13:54:07Z",
+          "downloads": 130,
+          "tagName": "v2.0"
+        },
+        {
+          "day": "2024-05-12T09:34:14Z",
+          "downloads": 25,
+          "tagName": "v3.0"
+        },
+        {
+          "day": "2024-05-17T18:30:18Z",
+          "downloads": 156,
+          "tagName": "v3.1"
+        }
+      ],
+      "assetTotalsByName": {
+        "announcement_zip": 331
+      },
+      "assetReleaseSeries": {
+        "announcement_zip": [
+          {
+            "tagName": "v3.1",
+            "day": "2024-05-17T18:30:18Z",
+            "downloads": 156
+          },
+          {
+            "tagName": "v3.0",
+            "day": "2024-05-12T09:34:14Z",
+            "downloads": 25
+          },
+          {
+            "tagName": "v2.0",
+            "day": "2024-01-25T13:54:07Z",
+            "downloads": 130
+          },
+          {
+            "tagName": "v1.0.1",
+            "day": "2024-01-12T06:50:11Z",
+            "downloads": 11
+          },
+          {
+            "tagName": "v1.0",
+            "day": "2024-01-11T16:01:07Z",
+            "downloads": 9
+          }
+        ]
+      },
+      "assetTotalsByParsedKey": {
+        "announcement_zip": 331
+      },
+      "totalsByOs": {},
+      "totalsByArch": {},
+      "totalsByFormat": {
+        "zip": 331
+      },
+      "totalsByVariant": {},
+      "attributeReleaseSeries": {
+        "os": {},
+        "arch": {},
+        "format": {
+          "zip": {
+            "v3.1": 156,
+            "v3.0": 25,
+            "v2.0": 130,
+            "v1.0.1": 11,
+            "v1.0": 9
+          }
+        },
+        "variant": {},
+        "version": {}
+      },
+      "assetAttributesByKey": {
+        "announcement_zip": {
+          "project": "Announcement",
+          "format": "zip"
+        }
+      }
+    }
+  },
+  {
+    "platform": "GitHub",
     "name": "sailpoint-oss/colab-ui-plugins",
-    "timestamp": "2026-11-23T00:31:10.733Z",
+    "timestamp": "2026-11-30T00:31:35.001Z",
     "metrics": {
       "stars": 1,
       "forks": 1,
@@ -12,15 +129,15 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 65058,
-      "repositoryAge": 66,
-      "lastActivity": 10,
+      "repositoryAge": 73,
+      "lastActivity": 17,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 66,
-      "uniqueVisitors": 12,
+      "viewsCount": 47,
+      "uniqueVisitors": 13,
       "latestRelease": null,
-      "clonesCount": 36,
+      "clonesCount": 21,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -46,7 +163,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-iiq-launch-quicklink",
-    "timestamp": "2026-11-23T00:31:10.862Z",
+    "timestamp": "2026-11-30T00:31:35.113Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -56,15 +173,15 @@
       "closedIssues": 0,
       "language": "JavaScript",
       "size": 2443,
-      "repositoryAge": 143,
-      "lastActivity": 17,
+      "repositoryAge": 150,
+      "lastActivity": 24,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 3,
-      "uniqueVisitors": 2,
+      "viewsCount": 11,
+      "uniqueVisitors": 4,
       "latestRelease": null,
-      "clonesCount": 13,
+      "clonesCount": 38,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -90,7 +207,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-iiq-Application-Entitlements-Plugin",
-    "timestamp": "2026-11-23T00:31:10.829Z",
+    "timestamp": "2026-11-30T00:31:35.076Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -100,15 +217,15 @@
       "closedIssues": 0,
       "language": "JavaScript",
       "size": 428,
-      "repositoryAge": 101,
-      "lastActivity": 18,
+      "repositoryAge": 108,
+      "lastActivity": 25,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 40,
-      "uniqueVisitors": 10,
+      "viewsCount": 12,
+      "uniqueVisitors": 6,
       "latestRelease": null,
-      "clonesCount": 15,
+      "clonesCount": 29,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -134,7 +251,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-sailpoint-identity-fusion",
-    "timestamp": "2026-11-23T00:31:10.950Z",
+    "timestamp": "2026-11-30T00:31:35.314Z",
     "metrics": {
       "stars": 7,
       "forks": 9,
@@ -144,19 +261,19 @@
       "closedIssues": 5,
       "language": "TypeScript",
       "size": 138096,
-      "repositoryAge": 964,
-      "lastActivity": 20,
+      "repositoryAge": 971,
+      "lastActivity": 27,
       "releaseCount": 14,
-      "totalReleaseDownloads": 173,
+      "totalReleaseDownloads": 174,
       "latestReleaseDownloads": 15,
-      "viewsCount": 150,
-      "uniqueVisitors": 44,
+      "viewsCount": 79,
+      "uniqueVisitors": 33,
       "latestRelease": "v2.1.9",
-      "clonesCount": 47,
+      "clonesCount": 141,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
-      "downloadsTotal": 173,
+      "downloadsTotal": 174,
       "downloadRange": [
         {
           "day": "2025-02-18T21:21:37Z",
@@ -205,7 +322,7 @@
         },
         {
           "day": "2025-12-09T14:50:44Z",
-          "downloads": 40,
+          "downloads": 41,
           "tagName": "v1.3.2"
         },
         {
@@ -230,7 +347,7 @@
         }
       ],
       "assetTotalsByName": {
-        "identity_zip": 173
+        "identity_zip": 174
       },
       "assetReleaseSeries": {
         "identity_zip": [
@@ -257,7 +374,7 @@
           {
             "tagName": "v1.3.2",
             "day": "2025-12-09T14:50:44Z",
-            "downloads": 40
+            "downloads": 41
           },
           {
             "tagName": "v1.3.1",
@@ -307,12 +424,12 @@
         ]
       },
       "assetTotalsByParsedKey": {
-        "identity_zip": 173
+        "identity_zip": 174
       },
       "totalsByOs": {},
       "totalsByArch": {},
       "totalsByFormat": {
-        "zip": 173
+        "zip": 174
       },
       "totalsByVariant": {},
       "attributeReleaseSeries": {
@@ -324,7 +441,7 @@
             "v2.1.8": 6,
             "v2.1.6": 10,
             "v2.1.5": 9,
-            "v1.3.2": 40,
+            "v1.3.2": 41,
             "v1.3.1": 8,
             "v1.3.0": 6,
             "v1.2.2": 22,
@@ -350,7 +467,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-cancelling-aging-access-requests",
-    "timestamp": "2026-11-23T00:31:10.824Z",
+    "timestamp": "2026-11-30T00:31:35.123Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -360,8 +477,482 @@
       "closedIssues": 0,
       "language": "Python",
       "size": 406,
-      "repositoryAge": 124,
-      "lastActivity": 31,
+      "repositoryAge": 131,
+      "lastActivity": 38,
+      "releaseCount": 0,
+      "totalReleaseDownloads": 0,
+      "latestReleaseDownloads": 0,
+      "viewsCount": 1,
+      "uniqueVisitors": 1,
+      "latestRelease": null,
+      "clonesCount": 11,
+      "topics": 0,
+      "license": "MIT License",
+      "defaultBranch": "main",
+      "downloadsTotal": 0,
+      "downloadRange": [],
+      "assetTotalsByName": {},
+      "assetReleaseSeries": {},
+      "assetTotalsByParsedKey": {},
+      "totalsByOs": {},
+      "totalsByArch": {},
+      "totalsByFormat": {},
+      "totalsByVariant": {},
+      "attributeReleaseSeries": {
+        "os": {},
+        "arch": {},
+        "format": {},
+        "variant": {},
+        "version": {}
+      },
+      "assetAttributesByKey": {}
+    }
+  },
+  {
+    "platform": "GitHub",
+    "name": "sailpoint-oss/colab-stunt-script",
+    "timestamp": "2026-11-30T00:31:35.132Z",
+    "metrics": {
+      "stars": 4,
+      "forks": 1,
+      "watchers": 2,
+      "totalIssues": 0,
+      "openIssues": 0,
+      "closedIssues": 0,
+      "language": "Shell",
+      "size": 595,
+      "repositoryAge": 1159,
+      "lastActivity": 52,
+      "releaseCount": 0,
+      "totalReleaseDownloads": 0,
+      "latestReleaseDownloads": 0,
+      "viewsCount": 14,
+      "uniqueVisitors": 10,
+      "latestRelease": null,
+      "clonesCount": 99,
+      "topics": 1,
+      "license": "MIT License",
+      "defaultBranch": "main",
+      "downloadsTotal": 0,
+      "downloadRange": [],
+      "assetTotalsByName": {},
+      "assetReleaseSeries": {},
+      "assetTotalsByParsedKey": {},
+      "totalsByOs": {},
+      "totalsByArch": {},
+      "totalsByFormat": {},
+      "totalsByVariant": {},
+      "attributeReleaseSeries": {
+        "os": {},
+        "arch": {},
+        "format": {},
+        "variant": {},
+        "version": {}
+      },
+      "assetAttributesByKey": {}
+    }
+  },
+  {
+    "platform": "GitHub",
+    "name": "sailpoint-oss/colab-SailPoint-IIQ-on-Docker",
+    "timestamp": "2026-11-30T00:31:35.060Z",
+    "metrics": {
+      "stars": 0,
+      "forks": 1,
+      "watchers": 0,
+      "totalIssues": 0,
+      "openIssues": 0,
+      "closedIssues": 0,
+      "language": "TSQL",
+      "size": 1011,
+      "repositoryAge": 184,
+      "lastActivity": 90,
+      "releaseCount": 0,
+      "totalReleaseDownloads": 0,
+      "latestReleaseDownloads": 0,
+      "viewsCount": 42,
+      "uniqueVisitors": 8,
+      "latestRelease": null,
+      "clonesCount": 223,
+      "topics": 0,
+      "license": "MIT License",
+      "defaultBranch": "main",
+      "downloadsTotal": 0,
+      "downloadRange": [],
+      "assetTotalsByName": {},
+      "assetReleaseSeries": {},
+      "assetTotalsByParsedKey": {},
+      "totalsByOs": {},
+      "totalsByArch": {},
+      "totalsByFormat": {},
+      "totalsByVariant": {},
+      "attributeReleaseSeries": {
+        "os": {},
+        "arch": {},
+        "format": {},
+        "variant": {},
+        "version": {}
+      },
+      "assetAttributesByKey": {}
+    }
+  },
+  {
+    "platform": "GitHub",
+    "name": "sailpoint-oss/colab-IIQ-account-correlation-assistant-plugin",
+    "timestamp": "2026-11-30T00:31:35.350Z",
+    "metrics": {
+      "stars": 0,
+      "forks": 1,
+      "watchers": 0,
+      "totalIssues": 0,
+      "openIssues": 0,
+      "closedIssues": 0,
+      "language": "Java",
+      "size": 929,
+      "repositoryAge": 179,
+      "lastActivity": 118,
+      "releaseCount": 0,
+      "totalReleaseDownloads": 0,
+      "latestReleaseDownloads": 0,
+      "viewsCount": 0,
+      "uniqueVisitors": 0,
+      "latestRelease": null,
+      "clonesCount": 9,
+      "topics": 0,
+      "license": "MIT License",
+      "defaultBranch": "main",
+      "downloadsTotal": 0,
+      "downloadRange": [],
+      "assetTotalsByName": {},
+      "assetReleaseSeries": {},
+      "assetTotalsByParsedKey": {},
+      "totalsByOs": {},
+      "totalsByArch": {},
+      "totalsByFormat": {},
+      "totalsByVariant": {},
+      "attributeReleaseSeries": {
+        "os": {},
+        "arch": {},
+        "format": {},
+        "variant": {},
+        "version": {}
+      },
+      "assetAttributesByKey": {}
+    }
+  },
+  {
+    "platform": "GitHub",
+    "name": "sailpoint-oss/colab-workflows",
+    "timestamp": "2026-11-30T00:31:38.343Z",
+    "metrics": {
+      "stars": 21,
+      "forks": 24,
+      "watchers": 5,
+      "totalIssues": 0,
+      "openIssues": 0,
+      "closedIssues": 0,
+      "language": null,
+      "size": 492,
+      "repositoryAge": 1161,
+      "lastActivity": 163,
+      "releaseCount": 0,
+      "totalReleaseDownloads": 0,
+      "latestReleaseDownloads": 0,
+      "viewsCount": 156,
+      "uniqueVisitors": 47,
+      "latestRelease": null,
+      "clonesCount": 29,
+      "topics": 1,
+      "license": "MIT License",
+      "defaultBranch": "main",
+      "downloadsTotal": 0,
+      "downloadRange": [],
+      "assetTotalsByName": {},
+      "assetReleaseSeries": {},
+      "assetTotalsByParsedKey": {},
+      "totalsByOs": {},
+      "totalsByArch": {},
+      "totalsByFormat": {},
+      "totalsByVariant": {},
+      "attributeReleaseSeries": {
+        "os": {},
+        "arch": {},
+        "format": {},
+        "variant": {},
+        "version": {}
+      },
+      "assetAttributesByKey": {}
+    }
+  },
+  {
+    "platform": "GitHub",
+    "name": "sailpoint-oss/colab-valdate-population-plugin",
+    "timestamp": "2026-11-30T00:31:34.983Z",
+    "metrics": {
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "totalIssues": 0,
+      "openIssues": 0,
+      "closedIssues": 0,
+      "language": null,
+      "size": 398,
+      "repositoryAge": 846,
+      "lastActivity": 163,
+      "releaseCount": 0,
+      "totalReleaseDownloads": 0,
+      "latestReleaseDownloads": 0,
+      "viewsCount": 0,
+      "uniqueVisitors": 0,
+      "latestRelease": null,
+      "clonesCount": 7,
+      "topics": 0,
+      "license": "MIT License",
+      "defaultBranch": "main",
+      "downloadsTotal": 0,
+      "downloadRange": [],
+      "assetTotalsByName": {},
+      "assetReleaseSeries": {},
+      "assetTotalsByParsedKey": {},
+      "totalsByOs": {},
+      "totalsByArch": {},
+      "totalsByFormat": {},
+      "totalsByVariant": {},
+      "attributeReleaseSeries": {
+        "os": {},
+        "arch": {},
+        "format": {},
+        "variant": {},
+        "version": {}
+      },
+      "assetAttributesByKey": {}
+    }
+  },
+  {
+    "platform": "GitHub",
+    "name": "sailpoint-oss/colab-transforms",
+    "timestamp": "2026-11-30T00:31:35.196Z",
+    "metrics": {
+      "stars": 2,
+      "forks": 11,
+      "watchers": 0,
+      "totalIssues": 0,
+      "openIssues": 0,
+      "closedIssues": 0,
+      "language": null,
+      "size": 424,
+      "repositoryAge": 1161,
+      "lastActivity": 163,
+      "releaseCount": 0,
+      "totalReleaseDownloads": 0,
+      "latestReleaseDownloads": 0,
+      "viewsCount": 26,
+      "uniqueVisitors": 12,
+      "latestRelease": null,
+      "clonesCount": 18,
+      "topics": 1,
+      "license": "MIT License",
+      "defaultBranch": "main",
+      "downloadsTotal": 0,
+      "downloadRange": [],
+      "assetTotalsByName": {},
+      "assetReleaseSeries": {},
+      "assetTotalsByParsedKey": {},
+      "totalsByOs": {},
+      "totalsByArch": {},
+      "totalsByFormat": {},
+      "totalsByVariant": {},
+      "attributeReleaseSeries": {
+        "os": {},
+        "arch": {},
+        "format": {},
+        "variant": {},
+        "version": {}
+      },
+      "assetAttributesByKey": {}
+    }
+  },
+  {
+    "platform": "GitHub",
+    "name": "sailpoint-oss/colab-siem-plugin",
+    "timestamp": "2026-11-30T00:31:35.142Z",
+    "metrics": {
+      "stars": 7,
+      "forks": 6,
+      "watchers": 0,
+      "totalIssues": 0,
+      "openIssues": 0,
+      "closedIssues": 0,
+      "language": "CSS",
+      "size": 2126,
+      "repositoryAge": 1159,
+      "lastActivity": 163,
+      "releaseCount": 1,
+      "totalReleaseDownloads": 122,
+      "latestReleaseDownloads": 122,
+      "viewsCount": 103,
+      "uniqueVisitors": 35,
+      "latestRelease": "v2.1.5",
+      "clonesCount": 269,
+      "topics": 1,
+      "license": "MIT License",
+      "defaultBranch": "main",
+      "downloadsTotal": 122,
+      "downloadRange": [
+        {
+          "day": "2025-12-15T21:21:11Z",
+          "downloads": 122,
+          "tagName": "v2.1.5"
+        }
+      ],
+      "assetTotalsByName": {
+        "siem_zip": 122
+      },
+      "assetReleaseSeries": {
+        "siem_zip": [
+          {
+            "tagName": "v2.1.5",
+            "day": "2025-12-15T21:21:11Z",
+            "downloads": 84
+          },
+          {
+            "tagName": "v2.1.5",
+            "day": "2025-12-15T21:21:11Z",
+            "downloads": 38
+          }
+        ]
+      },
+      "assetTotalsByParsedKey": {
+        "siem_zip": 122
+      },
+      "totalsByOs": {},
+      "totalsByArch": {},
+      "totalsByFormat": {
+        "zip": 122
+      },
+      "totalsByVariant": {},
+      "attributeReleaseSeries": {
+        "os": {},
+        "arch": {},
+        "format": {
+          "zip": {
+            "v2.1.5": 122
+          }
+        },
+        "variant": {},
+        "version": {}
+      },
+      "assetAttributesByKey": {
+        "siem_zip": {
+          "project": "SIEM",
+          "format": "zip"
+        }
+      }
+    }
+  },
+  {
+    "platform": "GitHub",
+    "name": "sailpoint-oss/colab-show-workgroup-member-plugin",
+    "timestamp": "2026-11-30T00:31:35.359Z",
+    "metrics": {
+      "stars": 0,
+      "forks": 1,
+      "watchers": 0,
+      "totalIssues": 0,
+      "openIssues": 0,
+      "closedIssues": 0,
+      "language": "Java",
+      "size": 405,
+      "repositoryAge": 671,
+      "lastActivity": 163,
+      "releaseCount": 0,
+      "totalReleaseDownloads": 0,
+      "latestReleaseDownloads": 0,
+      "viewsCount": 13,
+      "uniqueVisitors": 2,
+      "latestRelease": null,
+      "clonesCount": 9,
+      "topics": 0,
+      "license": "MIT License",
+      "defaultBranch": "main",
+      "downloadsTotal": 0,
+      "downloadRange": [],
+      "assetTotalsByName": {},
+      "assetReleaseSeries": {},
+      "assetTotalsByParsedKey": {},
+      "totalsByOs": {},
+      "totalsByArch": {},
+      "totalsByFormat": {},
+      "totalsByVariant": {},
+      "attributeReleaseSeries": {
+        "os": {},
+        "arch": {},
+        "format": {},
+        "variant": {},
+        "version": {}
+      },
+      "assetAttributesByKey": {}
+    }
+  },
+  {
+    "platform": "GitHub",
+    "name": "sailpoint-oss/colab-sailpoint-zapier-integration",
+    "timestamp": "2026-11-30T00:31:35.111Z",
+    "metrics": {
+      "stars": 1,
+      "forks": 1,
+      "watchers": 0,
+      "totalIssues": 0,
+      "openIssues": 0,
+      "closedIssues": 0,
+      "language": "JavaScript",
+      "size": 512,
+      "repositoryAge": 1160,
+      "lastActivity": 163,
+      "releaseCount": 0,
+      "totalReleaseDownloads": 0,
+      "latestReleaseDownloads": 0,
+      "viewsCount": 2,
+      "uniqueVisitors": 2,
+      "latestRelease": null,
+      "clonesCount": 13,
+      "topics": 1,
+      "license": "MIT License",
+      "defaultBranch": "main",
+      "downloadsTotal": 0,
+      "downloadRange": [],
+      "assetTotalsByName": {},
+      "assetReleaseSeries": {},
+      "assetTotalsByParsedKey": {},
+      "totalsByOs": {},
+      "totalsByArch": {},
+      "totalsByFormat": {},
+      "totalsByVariant": {},
+      "attributeReleaseSeries": {
+        "os": {},
+        "arch": {},
+        "format": {},
+        "variant": {},
+        "version": {}
+      },
+      "assetAttributesByKey": {}
+    }
+  },
+  {
+    "platform": "GitHub",
+    "name": "sailpoint-oss/colab-sailpoint-rule-restriction-vs-code-plugin",
+    "timestamp": "2026-11-30T00:31:35.246Z",
+    "metrics": {
+      "stars": 0,
+      "forks": 3,
+      "watchers": 0,
+      "totalIssues": 0,
+      "openIssues": 0,
+      "closedIssues": 0,
+      "language": "TypeScript",
+      "size": 419,
+      "repositoryAge": 1032,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
@@ -393,482 +984,8 @@
   },
   {
     "platform": "GitHub",
-    "name": "sailpoint-oss/colab-stunt-script",
-    "timestamp": "2026-11-23T00:31:10.824Z",
-    "metrics": {
-      "stars": 4,
-      "forks": 1,
-      "watchers": 2,
-      "totalIssues": 0,
-      "openIssues": 0,
-      "closedIssues": 0,
-      "language": "Shell",
-      "size": 595,
-      "repositoryAge": 1152,
-      "lastActivity": 45,
-      "releaseCount": 0,
-      "totalReleaseDownloads": 0,
-      "latestReleaseDownloads": 0,
-      "viewsCount": 10,
-      "uniqueVisitors": 7,
-      "latestRelease": null,
-      "clonesCount": 97,
-      "topics": 1,
-      "license": "MIT License",
-      "defaultBranch": "main",
-      "downloadsTotal": 0,
-      "downloadRange": [],
-      "assetTotalsByName": {},
-      "assetReleaseSeries": {},
-      "assetTotalsByParsedKey": {},
-      "totalsByOs": {},
-      "totalsByArch": {},
-      "totalsByFormat": {},
-      "totalsByVariant": {},
-      "attributeReleaseSeries": {
-        "os": {},
-        "arch": {},
-        "format": {},
-        "variant": {},
-        "version": {}
-      },
-      "assetAttributesByKey": {}
-    }
-  },
-  {
-    "platform": "GitHub",
-    "name": "sailpoint-oss/colab-SailPoint-IIQ-on-Docker",
-    "timestamp": "2026-11-23T00:31:10.740Z",
-    "metrics": {
-      "stars": 0,
-      "forks": 1,
-      "watchers": 0,
-      "totalIssues": 0,
-      "openIssues": 0,
-      "closedIssues": 0,
-      "language": "TSQL",
-      "size": 1011,
-      "repositoryAge": 177,
-      "lastActivity": 83,
-      "releaseCount": 0,
-      "totalReleaseDownloads": 0,
-      "latestReleaseDownloads": 0,
-      "viewsCount": 39,
-      "uniqueVisitors": 12,
-      "latestRelease": null,
-      "clonesCount": 37,
-      "topics": 0,
-      "license": "MIT License",
-      "defaultBranch": "main",
-      "downloadsTotal": 0,
-      "downloadRange": [],
-      "assetTotalsByName": {},
-      "assetReleaseSeries": {},
-      "assetTotalsByParsedKey": {},
-      "totalsByOs": {},
-      "totalsByArch": {},
-      "totalsByFormat": {},
-      "totalsByVariant": {},
-      "attributeReleaseSeries": {
-        "os": {},
-        "arch": {},
-        "format": {},
-        "variant": {},
-        "version": {}
-      },
-      "assetAttributesByKey": {}
-    }
-  },
-  {
-    "platform": "GitHub",
-    "name": "sailpoint-oss/colab-IIQ-account-correlation-assistant-plugin",
-    "timestamp": "2026-11-23T00:31:10.861Z",
-    "metrics": {
-      "stars": 0,
-      "forks": 1,
-      "watchers": 0,
-      "totalIssues": 0,
-      "openIssues": 0,
-      "closedIssues": 0,
-      "language": "Java",
-      "size": 929,
-      "repositoryAge": 172,
-      "lastActivity": 111,
-      "releaseCount": 0,
-      "totalReleaseDownloads": 0,
-      "latestReleaseDownloads": 0,
-      "viewsCount": 7,
-      "uniqueVisitors": 2,
-      "latestRelease": null,
-      "clonesCount": 5,
-      "topics": 0,
-      "license": "MIT License",
-      "defaultBranch": "main",
-      "downloadsTotal": 0,
-      "downloadRange": [],
-      "assetTotalsByName": {},
-      "assetReleaseSeries": {},
-      "assetTotalsByParsedKey": {},
-      "totalsByOs": {},
-      "totalsByArch": {},
-      "totalsByFormat": {},
-      "totalsByVariant": {},
-      "attributeReleaseSeries": {
-        "os": {},
-        "arch": {},
-        "format": {},
-        "variant": {},
-        "version": {}
-      },
-      "assetAttributesByKey": {}
-    }
-  },
-  {
-    "platform": "GitHub",
-    "name": "sailpoint-oss/colab-workflows",
-    "timestamp": "2026-11-23T00:31:10.816Z",
-    "metrics": {
-      "stars": 21,
-      "forks": 24,
-      "watchers": 5,
-      "totalIssues": 0,
-      "openIssues": 0,
-      "closedIssues": 0,
-      "language": null,
-      "size": 492,
-      "repositoryAge": 1154,
-      "lastActivity": 156,
-      "releaseCount": 0,
-      "totalReleaseDownloads": 0,
-      "latestReleaseDownloads": 0,
-      "viewsCount": 197,
-      "uniqueVisitors": 53,
-      "latestRelease": null,
-      "clonesCount": 26,
-      "topics": 1,
-      "license": "MIT License",
-      "defaultBranch": "main",
-      "downloadsTotal": 0,
-      "downloadRange": [],
-      "assetTotalsByName": {},
-      "assetReleaseSeries": {},
-      "assetTotalsByParsedKey": {},
-      "totalsByOs": {},
-      "totalsByArch": {},
-      "totalsByFormat": {},
-      "totalsByVariant": {},
-      "attributeReleaseSeries": {
-        "os": {},
-        "arch": {},
-        "format": {},
-        "variant": {},
-        "version": {}
-      },
-      "assetAttributesByKey": {}
-    }
-  },
-  {
-    "platform": "GitHub",
-    "name": "sailpoint-oss/colab-valdate-population-plugin",
-    "timestamp": "2026-11-23T00:31:10.942Z",
-    "metrics": {
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "totalIssues": 0,
-      "openIssues": 0,
-      "closedIssues": 0,
-      "language": null,
-      "size": 398,
-      "repositoryAge": 839,
-      "lastActivity": 156,
-      "releaseCount": 0,
-      "totalReleaseDownloads": 0,
-      "latestReleaseDownloads": 0,
-      "viewsCount": 0,
-      "uniqueVisitors": 0,
-      "latestRelease": null,
-      "clonesCount": 3,
-      "topics": 0,
-      "license": "MIT License",
-      "defaultBranch": "main",
-      "downloadsTotal": 0,
-      "downloadRange": [],
-      "assetTotalsByName": {},
-      "assetReleaseSeries": {},
-      "assetTotalsByParsedKey": {},
-      "totalsByOs": {},
-      "totalsByArch": {},
-      "totalsByFormat": {},
-      "totalsByVariant": {},
-      "attributeReleaseSeries": {
-        "os": {},
-        "arch": {},
-        "format": {},
-        "variant": {},
-        "version": {}
-      },
-      "assetAttributesByKey": {}
-    }
-  },
-  {
-    "platform": "GitHub",
-    "name": "sailpoint-oss/colab-transforms",
-    "timestamp": "2026-11-23T00:31:10.786Z",
-    "metrics": {
-      "stars": 2,
-      "forks": 12,
-      "watchers": 0,
-      "totalIssues": 0,
-      "openIssues": 0,
-      "closedIssues": 0,
-      "language": null,
-      "size": 424,
-      "repositoryAge": 1154,
-      "lastActivity": 156,
-      "releaseCount": 0,
-      "totalReleaseDownloads": 0,
-      "latestReleaseDownloads": 0,
-      "viewsCount": 19,
-      "uniqueVisitors": 10,
-      "latestRelease": null,
-      "clonesCount": 13,
-      "topics": 1,
-      "license": "MIT License",
-      "defaultBranch": "main",
-      "downloadsTotal": 0,
-      "downloadRange": [],
-      "assetTotalsByName": {},
-      "assetReleaseSeries": {},
-      "assetTotalsByParsedKey": {},
-      "totalsByOs": {},
-      "totalsByArch": {},
-      "totalsByFormat": {},
-      "totalsByVariant": {},
-      "attributeReleaseSeries": {
-        "os": {},
-        "arch": {},
-        "format": {},
-        "variant": {},
-        "version": {}
-      },
-      "assetAttributesByKey": {}
-    }
-  },
-  {
-    "platform": "GitHub",
-    "name": "sailpoint-oss/colab-siem-plugin",
-    "timestamp": "2026-11-23T00:31:10.870Z",
-    "metrics": {
-      "stars": 7,
-      "forks": 6,
-      "watchers": 0,
-      "totalIssues": 0,
-      "openIssues": 0,
-      "closedIssues": 0,
-      "language": "CSS",
-      "size": 2126,
-      "repositoryAge": 1152,
-      "lastActivity": 156,
-      "releaseCount": 1,
-      "totalReleaseDownloads": 120,
-      "latestReleaseDownloads": 120,
-      "viewsCount": 74,
-      "uniqueVisitors": 24,
-      "latestRelease": "v2.1.5",
-      "clonesCount": 8,
-      "topics": 1,
-      "license": "MIT License",
-      "defaultBranch": "main",
-      "downloadsTotal": 120,
-      "downloadRange": [
-        {
-          "day": "2025-12-15T21:21:11Z",
-          "downloads": 120,
-          "tagName": "v2.1.5"
-        }
-      ],
-      "assetTotalsByName": {
-        "siem_zip": 120
-      },
-      "assetReleaseSeries": {
-        "siem_zip": [
-          {
-            "tagName": "v2.1.5",
-            "day": "2025-12-15T21:21:11Z",
-            "downloads": 83
-          },
-          {
-            "tagName": "v2.1.5",
-            "day": "2025-12-15T21:21:11Z",
-            "downloads": 37
-          }
-        ]
-      },
-      "assetTotalsByParsedKey": {
-        "siem_zip": 120
-      },
-      "totalsByOs": {},
-      "totalsByArch": {},
-      "totalsByFormat": {
-        "zip": 120
-      },
-      "totalsByVariant": {},
-      "attributeReleaseSeries": {
-        "os": {},
-        "arch": {},
-        "format": {
-          "zip": {
-            "v2.1.5": 120
-          }
-        },
-        "variant": {},
-        "version": {}
-      },
-      "assetAttributesByKey": {
-        "siem_zip": {
-          "project": "SIEM",
-          "format": "zip"
-        }
-      }
-    }
-  },
-  {
-    "platform": "GitHub",
-    "name": "sailpoint-oss/colab-show-workgroup-member-plugin",
-    "timestamp": "2026-11-23T00:31:10.795Z",
-    "metrics": {
-      "stars": 0,
-      "forks": 1,
-      "watchers": 0,
-      "totalIssues": 0,
-      "openIssues": 0,
-      "closedIssues": 0,
-      "language": "Java",
-      "size": 405,
-      "repositoryAge": 664,
-      "lastActivity": 156,
-      "releaseCount": 0,
-      "totalReleaseDownloads": 0,
-      "latestReleaseDownloads": 0,
-      "viewsCount": 1,
-      "uniqueVisitors": 1,
-      "latestRelease": null,
-      "clonesCount": 5,
-      "topics": 0,
-      "license": "MIT License",
-      "defaultBranch": "main",
-      "downloadsTotal": 0,
-      "downloadRange": [],
-      "assetTotalsByName": {},
-      "assetReleaseSeries": {},
-      "assetTotalsByParsedKey": {},
-      "totalsByOs": {},
-      "totalsByArch": {},
-      "totalsByFormat": {},
-      "totalsByVariant": {},
-      "attributeReleaseSeries": {
-        "os": {},
-        "arch": {},
-        "format": {},
-        "variant": {},
-        "version": {}
-      },
-      "assetAttributesByKey": {}
-    }
-  },
-  {
-    "platform": "GitHub",
-    "name": "sailpoint-oss/colab-sailpoint-zapier-integration",
-    "timestamp": "2026-11-23T00:31:10.812Z",
-    "metrics": {
-      "stars": 1,
-      "forks": 1,
-      "watchers": 0,
-      "totalIssues": 0,
-      "openIssues": 0,
-      "closedIssues": 0,
-      "language": "JavaScript",
-      "size": 512,
-      "repositoryAge": 1153,
-      "lastActivity": 156,
-      "releaseCount": 0,
-      "totalReleaseDownloads": 0,
-      "latestReleaseDownloads": 0,
-      "viewsCount": 2,
-      "uniqueVisitors": 2,
-      "latestRelease": null,
-      "clonesCount": 12,
-      "topics": 1,
-      "license": "MIT License",
-      "defaultBranch": "main",
-      "downloadsTotal": 0,
-      "downloadRange": [],
-      "assetTotalsByName": {},
-      "assetReleaseSeries": {},
-      "assetTotalsByParsedKey": {},
-      "totalsByOs": {},
-      "totalsByArch": {},
-      "totalsByFormat": {},
-      "totalsByVariant": {},
-      "attributeReleaseSeries": {
-        "os": {},
-        "arch": {},
-        "format": {},
-        "variant": {},
-        "version": {}
-      },
-      "assetAttributesByKey": {}
-    }
-  },
-  {
-    "platform": "GitHub",
-    "name": "sailpoint-oss/colab-sailpoint-rule-restriction-vs-code-plugin",
-    "timestamp": "2026-11-23T00:31:10.939Z",
-    "metrics": {
-      "stars": 0,
-      "forks": 3,
-      "watchers": 0,
-      "totalIssues": 0,
-      "openIssues": 0,
-      "closedIssues": 0,
-      "language": "TypeScript",
-      "size": 419,
-      "repositoryAge": 1025,
-      "lastActivity": 156,
-      "releaseCount": 0,
-      "totalReleaseDownloads": 0,
-      "latestReleaseDownloads": 0,
-      "viewsCount": 0,
-      "uniqueVisitors": 0,
-      "latestRelease": null,
-      "clonesCount": 4,
-      "topics": 0,
-      "license": "MIT License",
-      "defaultBranch": "main",
-      "downloadsTotal": 0,
-      "downloadRange": [],
-      "assetTotalsByName": {},
-      "assetReleaseSeries": {},
-      "assetTotalsByParsedKey": {},
-      "totalsByOs": {},
-      "totalsByArch": {},
-      "totalsByFormat": {},
-      "totalsByVariant": {},
-      "attributeReleaseSeries": {
-        "os": {},
-        "arch": {},
-        "format": {},
-        "variant": {},
-        "version": {}
-      },
-      "assetAttributesByKey": {}
-    }
-  },
-  {
-    "platform": "GitHub",
     "name": "sailpoint-oss/colab-sailpoint-configuration-manager",
-    "timestamp": "2026-11-23T00:31:10.818Z",
+    "timestamp": "2026-11-30T00:31:35.272Z",
     "metrics": {
       "stars": 2,
       "forks": 3,
@@ -878,15 +995,15 @@
       "closedIssues": 0,
       "language": "PowerShell",
       "size": 486,
-      "repositoryAge": 998,
-      "lastActivity": 156,
+      "repositoryAge": 1005,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 8,
+      "viewsCount": 14,
       "uniqueVisitors": 3,
       "latestRelease": null,
-      "clonesCount": 9,
+      "clonesCount": 32,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -912,7 +1029,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-customizer-entra-id-plus",
-    "timestamp": "2026-11-23T00:31:10.903Z",
+    "timestamp": "2026-11-30T00:31:35.189Z",
     "metrics": {
       "stars": 0,
       "forks": 2,
@@ -922,15 +1039,15 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 1004,
-      "repositoryAge": 515,
-      "lastActivity": 156,
+      "repositoryAge": 522,
+      "lastActivity": 163,
       "releaseCount": 2,
       "totalReleaseDownloads": 7,
       "latestReleaseDownloads": 1,
-      "viewsCount": 2,
+      "viewsCount": 3,
       "uniqueVisitors": 2,
       "latestRelease": "v0.1.4",
-      "clonesCount": 7,
+      "clonesCount": 16,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -996,7 +1113,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-thomsonreuters-document-intelligence",
-    "timestamp": "2026-11-23T00:31:10.933Z",
+    "timestamp": "2026-11-30T00:31:35.211Z",
     "metrics": {
       "stars": 1,
       "forks": 1,
@@ -1006,15 +1123,15 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 474,
-      "repositoryAge": 727,
-      "lastActivity": 156,
+      "repositoryAge": 734,
+      "lastActivity": 163,
       "releaseCount": 1,
       "totalReleaseDownloads": 2,
       "latestReleaseDownloads": 2,
       "viewsCount": 0,
       "uniqueVisitors": 0,
       "latestRelease": "v0.1.0",
-      "clonesCount": 2,
+      "clonesCount": 11,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -1069,7 +1186,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-search-loopback",
-    "timestamp": "2026-11-23T00:31:10.888Z",
+    "timestamp": "2026-11-30T00:31:35.168Z",
     "metrics": {
       "stars": 0,
       "forks": 2,
@@ -1079,45 +1196,45 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 706,
-      "repositoryAge": 668,
-      "lastActivity": 156,
+      "repositoryAge": 675,
+      "lastActivity": 163,
       "releaseCount": 1,
-      "totalReleaseDownloads": 6,
-      "latestReleaseDownloads": 6,
-      "viewsCount": 1,
-      "uniqueVisitors": 1,
+      "totalReleaseDownloads": 7,
+      "latestReleaseDownloads": 7,
+      "viewsCount": 28,
+      "uniqueVisitors": 4,
       "latestRelease": "v0.1.0",
-      "clonesCount": 7,
+      "clonesCount": 12,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
-      "downloadsTotal": 6,
+      "downloadsTotal": 7,
       "downloadRange": [
         {
           "day": "2025-12-17T16:37:24Z",
-          "downloads": 6,
+          "downloads": 7,
           "tagName": "v0.1.0"
         }
       ],
       "assetTotalsByName": {
-        "saas_zip": 6
+        "saas_zip": 7
       },
       "assetReleaseSeries": {
         "saas_zip": [
           {
             "tagName": "v0.1.0",
             "day": "2025-12-17T16:37:24Z",
-            "downloads": 6
+            "downloads": 7
           }
         ]
       },
       "assetTotalsByParsedKey": {
-        "saas_zip": 6
+        "saas_zip": 7
       },
       "totalsByOs": {},
       "totalsByArch": {},
       "totalsByFormat": {
-        "zip": 6
+        "zip": 7
       },
       "totalsByVariant": {},
       "attributeReleaseSeries": {
@@ -1125,7 +1242,7 @@
         "arch": {},
         "format": {
           "zip": {
-            "v0.1.0": 6
+            "v0.1.0": 7
           }
         },
         "variant": {},
@@ -1142,7 +1259,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-rambase-cloud-erp",
-    "timestamp": "2026-11-23T00:31:10.832Z",
+    "timestamp": "2026-11-30T00:31:35.227Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -1152,15 +1269,15 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 1237,
-      "repositoryAge": 1153,
-      "lastActivity": 156,
+      "repositoryAge": 1160,
+      "lastActivity": 163,
       "releaseCount": 1,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 0,
-      "uniqueVisitors": 0,
+      "viewsCount": 1,
+      "uniqueVisitors": 1,
       "latestRelease": "v1.0",
-      "clonesCount": 7,
+      "clonesCount": 12,
       "topics": 1,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -1215,7 +1332,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-proxy-entitlements",
-    "timestamp": "2026-11-23T00:31:10.950Z",
+    "timestamp": "2026-11-30T00:31:35.180Z",
     "metrics": {
       "stars": 1,
       "forks": 1,
@@ -1225,15 +1342,15 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 1056,
-      "repositoryAge": 515,
-      "lastActivity": 156,
+      "repositoryAge": 522,
+      "lastActivity": 163,
       "releaseCount": 1,
       "totalReleaseDownloads": 1,
       "latestReleaseDownloads": 1,
-      "viewsCount": 3,
-      "uniqueVisitors": 3,
+      "viewsCount": 45,
+      "uniqueVisitors": 5,
       "latestRelease": "v0.1.1",
-      "clonesCount": 7,
+      "clonesCount": 12,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -1288,7 +1405,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-proofpoint",
-    "timestamp": "2026-11-23T00:31:10.767Z",
+    "timestamp": "2026-11-30T00:31:35.161Z",
     "metrics": {
       "stars": 0,
       "forks": 2,
@@ -1298,15 +1415,15 @@
       "closedIssues": 0,
       "language": null,
       "size": 400,
-      "repositoryAge": 1152,
-      "lastActivity": 156,
+      "repositoryAge": 1159,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
       "viewsCount": 0,
       "uniqueVisitors": 0,
       "latestRelease": null,
-      "clonesCount": 5,
+      "clonesCount": 9,
       "topics": 1,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -1332,7 +1449,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-prisma-sase",
-    "timestamp": "2026-11-23T00:31:10.858Z",
+    "timestamp": "2026-11-30T00:31:35.240Z",
     "metrics": {
       "stars": 1,
       "forks": 2,
@@ -1342,15 +1459,15 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 656,
-      "repositoryAge": 849,
-      "lastActivity": 156,
+      "repositoryAge": 856,
+      "lastActivity": 163,
       "releaseCount": 1,
       "totalReleaseDownloads": 2,
       "latestReleaseDownloads": 2,
-      "viewsCount": 2,
-      "uniqueVisitors": 2,
+      "viewsCount": 3,
+      "uniqueVisitors": 3,
       "latestRelease": "v1.0.0",
-      "clonesCount": 10,
+      "clonesCount": 13,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -1405,7 +1522,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-peloton-platform",
-    "timestamp": "2026-11-23T00:31:11.033Z",
+    "timestamp": "2026-11-30T00:31:35.142Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -1415,15 +1532,15 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 466,
-      "repositoryAge": 572,
-      "lastActivity": 156,
+      "repositoryAge": 579,
+      "lastActivity": 163,
       "releaseCount": 1,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
       "viewsCount": 0,
       "uniqueVisitors": 0,
       "latestRelease": "v0.1.0",
-      "clonesCount": 7,
+      "clonesCount": 10,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -1478,7 +1595,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-peloton-landview",
-    "timestamp": "2026-11-23T00:31:10.978Z",
+    "timestamp": "2026-11-30T00:31:35.162Z",
     "metrics": {
       "stars": 0,
       "forks": 0,
@@ -1488,15 +1605,15 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 678,
-      "repositoryAge": 975,
-      "lastActivity": 156,
+      "repositoryAge": 982,
+      "lastActivity": 163,
       "releaseCount": 1,
       "totalReleaseDownloads": 1,
       "latestReleaseDownloads": 1,
       "viewsCount": 1,
       "uniqueVisitors": 1,
       "latestRelease": "v0.2.0",
-      "clonesCount": 6,
+      "clonesCount": 8,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -1551,7 +1668,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-pan-customer-service-portal",
-    "timestamp": "2026-11-23T00:31:10.780Z",
+    "timestamp": "2026-11-30T00:31:35.160Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -1561,15 +1678,15 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 672,
-      "repositoryAge": 849,
-      "lastActivity": 156,
+      "repositoryAge": 856,
+      "lastActivity": 163,
       "releaseCount": 1,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
       "viewsCount": 0,
       "uniqueVisitors": 0,
       "latestRelease": "v1.0.0",
-      "clonesCount": 8,
+      "clonesCount": 9,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -1624,7 +1741,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-outlook-out-of-office",
-    "timestamp": "2026-11-23T00:31:10.932Z",
+    "timestamp": "2026-11-30T00:31:35.117Z",
     "metrics": {
       "stars": 1,
       "forks": 1,
@@ -1634,15 +1751,15 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 1592,
-      "repositoryAge": 1103,
-      "lastActivity": 156,
+      "repositoryAge": 1110,
+      "lastActivity": 163,
       "releaseCount": 1,
       "totalReleaseDownloads": 6,
       "latestReleaseDownloads": 6,
       "viewsCount": 7,
-      "uniqueVisitors": 2,
+      "uniqueVisitors": 1,
       "latestRelease": "v1.1.0",
-      "clonesCount": 6,
+      "clonesCount": 10,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -1697,7 +1814,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-identitynow-orphan-accounts",
-    "timestamp": "2026-11-23T00:31:10.821Z",
+    "timestamp": "2026-11-30T00:31:35.183Z",
     "metrics": {
       "stars": 2,
       "forks": 6,
@@ -1707,15 +1824,15 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 928,
-      "repositoryAge": 1152,
-      "lastActivity": 156,
+      "repositoryAge": 1159,
+      "lastActivity": 163,
       "releaseCount": 1,
       "totalReleaseDownloads": 2,
       "latestReleaseDownloads": 2,
-      "viewsCount": 17,
-      "uniqueVisitors": 5,
+      "viewsCount": 16,
+      "uniqueVisitors": 3,
       "latestRelease": "v0.3.4",
-      "clonesCount": 11,
+      "clonesCount": 14,
       "topics": 1,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -1770,7 +1887,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-identitynow-management",
-    "timestamp": "2026-11-23T00:31:10.808Z",
+    "timestamp": "2026-11-30T00:31:35.370Z",
     "metrics": {
       "stars": 5,
       "forks": 9,
@@ -1780,45 +1897,45 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 511,
-      "repositoryAge": 1153,
-      "lastActivity": 156,
+      "repositoryAge": 1160,
+      "lastActivity": 163,
       "releaseCount": 1,
-      "totalReleaseDownloads": 7,
-      "latestReleaseDownloads": 7,
-      "viewsCount": 21,
-      "uniqueVisitors": 7,
+      "totalReleaseDownloads": 8,
+      "latestReleaseDownloads": 8,
+      "viewsCount": 7,
+      "uniqueVisitors": 4,
       "latestRelease": "v2.1.7",
-      "clonesCount": 11,
+      "clonesCount": 15,
       "topics": 0,
       "license": null,
       "defaultBranch": "main",
-      "downloadsTotal": 7,
+      "downloadsTotal": 8,
       "downloadRange": [
         {
           "day": "2025-12-17T16:32:43Z",
-          "downloads": 7,
+          "downloads": 8,
           "tagName": "v2.1.7"
         }
       ],
       "assetTotalsByName": {
-        "identitynowmanagement_zip": 7
+        "identitynowmanagement_zip": 8
       },
       "assetReleaseSeries": {
         "identitynowmanagement_zip": [
           {
             "tagName": "v2.1.7",
             "day": "2025-12-17T16:32:43Z",
-            "downloads": 7
+            "downloads": 8
           }
         ]
       },
       "assetTotalsByParsedKey": {
-        "identitynowmanagement_zip": 7
+        "identitynowmanagement_zip": 8
       },
       "totalsByOs": {},
       "totalsByArch": {},
       "totalsByFormat": {
-        "zip": 7
+        "zip": 8
       },
       "totalsByVariant": {},
       "attributeReleaseSeries": {
@@ -1826,7 +1943,7 @@
         "arch": {},
         "format": {
           "zip": {
-            "v2.1.7": 7
+            "v2.1.7": 8
           }
         },
         "variant": {},
@@ -1843,7 +1960,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-genetec-clearid",
-    "timestamp": "2026-11-23T00:31:10.840Z",
+    "timestamp": "2026-11-30T00:31:35.588Z",
     "metrics": {
       "stars": 2,
       "forks": 1,
@@ -1853,19 +1970,19 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 1260,
-      "repositoryAge": 1152,
-      "lastActivity": 156,
+      "repositoryAge": 1159,
+      "lastActivity": 163,
       "releaseCount": 2,
-      "totalReleaseDownloads": 12,
-      "latestReleaseDownloads": 12,
-      "viewsCount": 19,
-      "uniqueVisitors": 6,
+      "totalReleaseDownloads": 13,
+      "latestReleaseDownloads": 13,
+      "viewsCount": 8,
+      "uniqueVisitors": 5,
       "latestRelease": "v1.2.1",
-      "clonesCount": 18,
+      "clonesCount": 21,
       "topics": 1,
       "license": "MIT License",
       "defaultBranch": "main",
-      "downloadsTotal": 12,
+      "downloadsTotal": 13,
       "downloadRange": [
         {
           "day": "2025-12-12T21:14:11Z",
@@ -1874,29 +1991,29 @@
         },
         {
           "day": "2025-12-12T21:33:37Z",
-          "downloads": 12,
+          "downloads": 13,
           "tagName": "v1.2.1"
         }
       ],
       "assetTotalsByName": {
-        "clearid_zip": 12
+        "clearid_zip": 13
       },
       "assetReleaseSeries": {
         "clearid_zip": [
           {
             "tagName": "v1.2.1",
             "day": "2025-12-12T21:33:37Z",
-            "downloads": 12
+            "downloads": 13
           }
         ]
       },
       "assetTotalsByParsedKey": {
-        "clearid_zip": 12
+        "clearid_zip": 13
       },
       "totalsByOs": {},
       "totalsByArch": {},
       "totalsByFormat": {
-        "zip": 12
+        "zip": 13
       },
       "totalsByVariant": {},
       "attributeReleaseSeries": {
@@ -1904,7 +2021,7 @@
         "arch": {},
         "format": {
           "zip": {
-            "v1.2.1": 12
+            "v1.2.1": 13
           }
         },
         "variant": {},
@@ -1921,7 +2038,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-delimited-file",
-    "timestamp": "2026-11-23T00:31:10.822Z",
+    "timestamp": "2026-11-30T00:31:35.234Z",
     "metrics": {
       "stars": 1,
       "forks": 2,
@@ -1931,45 +2048,45 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 742,
-      "repositoryAge": 849,
-      "lastActivity": 156,
+      "repositoryAge": 856,
+      "lastActivity": 163,
       "releaseCount": 1,
-      "totalReleaseDownloads": 10,
-      "latestReleaseDownloads": 10,
-      "viewsCount": 0,
-      "uniqueVisitors": 0,
+      "totalReleaseDownloads": 11,
+      "latestReleaseDownloads": 11,
+      "viewsCount": 4,
+      "uniqueVisitors": 2,
       "latestRelease": "v0.1.5",
-      "clonesCount": 8,
+      "clonesCount": 27,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
-      "downloadsTotal": 10,
+      "downloadsTotal": 11,
       "downloadRange": [
         {
           "day": "2025-12-17T16:37:12Z",
-          "downloads": 10,
+          "downloads": 11,
           "tagName": "v0.1.5"
         }
       ],
       "assetTotalsByName": {
-        "isc_zip": 10
+        "isc_zip": 11
       },
       "assetReleaseSeries": {
         "isc_zip": [
           {
             "tagName": "v0.1.5",
             "day": "2025-12-17T16:37:12Z",
-            "downloads": 10
+            "downloads": 11
           }
         ]
       },
       "assetTotalsByParsedKey": {
-        "isc_zip": 10
+        "isc_zip": 11
       },
       "totalsByOs": {},
       "totalsByArch": {},
       "totalsByFormat": {
-        "zip": 10
+        "zip": 11
       },
       "totalsByVariant": {},
       "attributeReleaseSeries": {
@@ -1977,7 +2094,7 @@
         "arch": {},
         "format": {
           "zip": {
-            "v0.1.5": 10
+            "v0.1.5": 11
           }
         },
         "variant": {},
@@ -1994,7 +2111,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-cyber-ark-rbac",
-    "timestamp": "2026-11-23T00:31:10.927Z",
+    "timestamp": "2026-11-30T00:31:35.149Z",
     "metrics": {
       "stars": 0,
       "forks": 4,
@@ -2004,15 +2121,15 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 469,
-      "repositoryAge": 636,
-      "lastActivity": 156,
+      "repositoryAge": 643,
+      "lastActivity": 163,
       "releaseCount": 1,
       "totalReleaseDownloads": 3,
       "latestReleaseDownloads": 3,
-      "viewsCount": 2,
-      "uniqueVisitors": 1,
+      "viewsCount": 4,
+      "uniqueVisitors": 2,
       "latestRelease": "v0.1.0",
-      "clonesCount": 8,
+      "clonesCount": 12,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -2067,7 +2184,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-beyondtrust-representatives",
-    "timestamp": "2026-11-23T00:31:10.868Z",
+    "timestamp": "2026-11-30T00:31:35.182Z",
     "metrics": {
       "stars": 1,
       "forks": 1,
@@ -2077,15 +2194,15 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 11400,
-      "repositoryAge": 1027,
-      "lastActivity": 156,
+      "repositoryAge": 1034,
+      "lastActivity": 163,
       "releaseCount": 1,
       "totalReleaseDownloads": 3,
       "latestReleaseDownloads": 3,
-      "viewsCount": 5,
-      "uniqueVisitors": 3,
+      "viewsCount": 2,
+      "uniqueVisitors": 2,
       "latestRelease": "v0.1.0",
-      "clonesCount": 24,
+      "clonesCount": 44,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -2140,7 +2257,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-beyondtrust-privilege-management-cloud",
-    "timestamp": "2026-11-23T00:31:10.892Z",
+    "timestamp": "2026-11-30T00:31:35.029Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -2150,45 +2267,45 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 6890,
-      "repositoryAge": 1027,
-      "lastActivity": 156,
+      "repositoryAge": 1034,
+      "lastActivity": 163,
       "releaseCount": 1,
-      "totalReleaseDownloads": 5,
-      "latestReleaseDownloads": 5,
-      "viewsCount": 24,
-      "uniqueVisitors": 4,
+      "totalReleaseDownloads": 6,
+      "latestReleaseDownloads": 6,
+      "viewsCount": 25,
+      "uniqueVisitors": 5,
       "latestRelease": "v0.1.0",
-      "clonesCount": 8,
+      "clonesCount": 12,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
-      "downloadsTotal": 5,
+      "downloadsTotal": 6,
       "downloadRange": [
         {
           "day": "2025-12-17T16:32:20Z",
-          "downloads": 5,
+          "downloads": 6,
           "tagName": "v0.1.0"
         }
       ],
       "assetTotalsByName": {
-        "beyondtrust_zip": 5
+        "beyondtrust_zip": 6
       },
       "assetReleaseSeries": {
         "beyondtrust_zip": [
           {
             "tagName": "v0.1.0",
             "day": "2025-12-17T16:32:20Z",
-            "downloads": 5
+            "downloads": 6
           }
         ]
       },
       "assetTotalsByParsedKey": {
-        "beyondtrust_zip": 5
+        "beyondtrust_zip": 6
       },
       "totalsByOs": {},
       "totalsByArch": {},
       "totalsByFormat": {
-        "zip": 5
+        "zip": 6
       },
       "totalsByVariant": {},
       "attributeReleaseSeries": {
@@ -2196,7 +2313,7 @@
         "arch": {},
         "format": {
           "zip": {
-            "v0.1.0": 5
+            "v0.1.0": 6
           }
         },
         "variant": {},
@@ -2213,7 +2330,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-beyondtrust-pra",
-    "timestamp": "2026-11-23T00:31:10.868Z",
+    "timestamp": "2026-11-30T00:31:35.085Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -2223,15 +2340,15 @@
       "closedIssues": 0,
       "language": null,
       "size": 400,
-      "repositoryAge": 1153,
-      "lastActivity": 156,
+      "repositoryAge": 1160,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
       "viewsCount": 1,
       "uniqueVisitors": 1,
       "latestRelease": null,
-      "clonesCount": 9,
+      "clonesCount": 12,
       "topics": 1,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -2257,7 +2374,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-beyondtrust-pmcloud-computers",
-    "timestamp": "2026-11-23T00:31:10.906Z",
+    "timestamp": "2026-11-30T00:31:35.231Z",
     "metrics": {
       "stars": 1,
       "forks": 2,
@@ -2267,15 +2384,15 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 6262,
-      "repositoryAge": 1027,
-      "lastActivity": 156,
+      "repositoryAge": 1034,
+      "lastActivity": 163,
       "releaseCount": 3,
       "totalReleaseDownloads": 1,
       "latestReleaseDownloads": 1,
       "viewsCount": 5,
       "uniqueVisitors": 2,
       "latestRelease": "v0.1.0",
-      "clonesCount": 8,
+      "clonesCount": 12,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -2340,7 +2457,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-beyondtrust-epm",
-    "timestamp": "2026-11-23T00:31:10.848Z",
+    "timestamp": "2026-11-30T00:31:35.043Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -2350,15 +2467,15 @@
       "closedIssues": 0,
       "language": null,
       "size": 400,
-      "repositoryAge": 1153,
-      "lastActivity": 156,
+      "repositoryAge": 1160,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
       "viewsCount": 2,
       "uniqueVisitors": 1,
       "latestRelease": null,
-      "clonesCount": 6,
+      "clonesCount": 11,
       "topics": 1,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -2384,7 +2501,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-attribute-generator",
-    "timestamp": "2026-11-23T00:31:10.855Z",
+    "timestamp": "2026-11-30T00:31:35.112Z",
     "metrics": {
       "stars": 1,
       "forks": 1,
@@ -2394,15 +2511,15 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 1038,
-      "repositoryAge": 515,
-      "lastActivity": 156,
+      "repositoryAge": 522,
+      "lastActivity": 163,
       "releaseCount": 2,
       "totalReleaseDownloads": 8,
       "latestReleaseDownloads": 8,
       "viewsCount": 6,
       "uniqueVisitors": 3,
       "latestRelease": "v0.2.5",
-      "clonesCount": 3,
+      "clonesCount": 13,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -2468,7 +2585,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-saas-conn-access-management",
-    "timestamp": "2026-11-23T00:31:10.907Z",
+    "timestamp": "2026-11-30T00:31:35.313Z",
     "metrics": {
       "stars": 1,
       "forks": 2,
@@ -2478,19 +2595,19 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 521,
-      "repositoryAge": 515,
-      "lastActivity": 156,
+      "repositoryAge": 522,
+      "lastActivity": 163,
       "releaseCount": 3,
-      "totalReleaseDownloads": 10,
+      "totalReleaseDownloads": 11,
       "latestReleaseDownloads": 3,
-      "viewsCount": 5,
-      "uniqueVisitors": 5,
+      "viewsCount": 11,
+      "uniqueVisitors": 3,
       "latestRelease": "v0.2.1",
-      "clonesCount": 5,
+      "clonesCount": 15,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
-      "downloadsTotal": 10,
+      "downloadsTotal": 11,
       "downloadRange": [
         {
           "day": "2025-12-17T16:45:11Z",
@@ -2499,7 +2616,7 @@
         },
         {
           "day": "2026-02-04T14:11:27Z",
-          "downloads": 6,
+          "downloads": 7,
           "tagName": "v0.2.0"
         },
         {
@@ -2509,7 +2626,7 @@
         }
       ],
       "assetTotalsByName": {
-        "access_zip": 10
+        "access_zip": 11
       },
       "assetReleaseSeries": {
         "access_zip": [
@@ -2521,7 +2638,7 @@
           {
             "tagName": "v0.2.0",
             "day": "2026-02-04T14:11:27Z",
-            "downloads": 6
+            "downloads": 7
           },
           {
             "tagName": "v0.1.1",
@@ -2531,12 +2648,12 @@
         ]
       },
       "assetTotalsByParsedKey": {
-        "access_zip": 10
+        "access_zip": 11
       },
       "totalsByOs": {},
       "totalsByArch": {},
       "totalsByFormat": {
-        "zip": 10
+        "zip": 11
       },
       "totalsByVariant": {},
       "attributeReleaseSeries": {
@@ -2545,7 +2662,7 @@
         "format": {
           "zip": {
             "v0.2.1": 3,
-            "v0.2.0": 6,
+            "v0.2.0": 7,
             "v0.1.1": 1
           }
         },
@@ -2563,25 +2680,25 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-rules",
-    "timestamp": "2026-11-23T00:31:10.824Z",
+    "timestamp": "2026-11-30T00:31:35.357Z",
     "metrics": {
       "stars": 4,
-      "forks": 8,
+      "forks": 7,
       "watchers": 1,
       "totalIssues": 0,
       "openIssues": 0,
       "closedIssues": 0,
       "language": null,
       "size": 421,
-      "repositoryAge": 1154,
-      "lastActivity": 156,
+      "repositoryAge": 1161,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 102,
-      "uniqueVisitors": 41,
+      "viewsCount": 99,
+      "uniqueVisitors": 40,
       "latestRelease": null,
-      "clonesCount": 15,
+      "clonesCount": 23,
       "topics": 1,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -2607,7 +2724,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-reports",
-    "timestamp": "2026-11-23T00:31:10.940Z",
+    "timestamp": "2026-11-30T00:31:35.161Z",
     "metrics": {
       "stars": 1,
       "forks": 1,
@@ -2617,15 +2734,15 @@
       "closedIssues": 0,
       "language": "Java",
       "size": 411,
-      "repositoryAge": 1112,
-      "lastActivity": 156,
+      "repositoryAge": 1119,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 43,
+      "viewsCount": 25,
       "uniqueVisitors": 4,
       "latestRelease": null,
-      "clonesCount": 5,
+      "clonesCount": 22,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -2651,7 +2768,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-repo-template",
-    "timestamp": "2026-11-23T00:31:10.795Z",
+    "timestamp": "2026-11-30T00:31:35.062Z",
     "metrics": {
       "stars": 0,
       "forks": 4,
@@ -2661,15 +2778,15 @@
       "closedIssues": 0,
       "language": null,
       "size": 427,
-      "repositoryAge": 1580,
-      "lastActivity": 156,
+      "repositoryAge": 1587,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 1,
-      "uniqueVisitors": 1,
+      "viewsCount": 4,
+      "uniqueVisitors": 3,
       "latestRelease": null,
-      "clonesCount": 6,
+      "clonesCount": 11,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -2695,7 +2812,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-provisioning-simulator-plugin",
-    "timestamp": "2026-11-23T00:31:10.915Z",
+    "timestamp": "2026-11-30T00:31:35.217Z",
     "metrics": {
       "stars": 2,
       "forks": 1,
@@ -2705,15 +2822,15 @@
       "closedIssues": 3,
       "language": "Java",
       "size": 15200,
-      "repositoryAge": 928,
-      "lastActivity": 156,
+      "repositoryAge": 935,
+      "lastActivity": 163,
       "releaseCount": 3,
       "totalReleaseDownloads": 26,
       "latestReleaseDownloads": 23,
-      "viewsCount": 26,
-      "uniqueVisitors": 5,
+      "viewsCount": 27,
+      "uniqueVisitors": 6,
       "latestRelease": "1.2",
-      "clonesCount": 22,
+      "clonesCount": 160,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -2813,7 +2930,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-proofpoint-plugin",
-    "timestamp": "2026-11-23T00:31:10.964Z",
+    "timestamp": "2026-11-30T00:31:35.184Z",
     "metrics": {
       "stars": 1,
       "forks": 1,
@@ -2823,15 +2940,15 @@
       "closedIssues": 0,
       "language": "Java",
       "size": 609,
-      "repositoryAge": 1152,
-      "lastActivity": 156,
+      "repositoryAge": 1159,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 1,
-      "uniqueVisitors": 1,
+      "viewsCount": 2,
+      "uniqueVisitors": 2,
       "latestRelease": null,
-      "clonesCount": 5,
+      "clonesCount": 9,
       "topics": 1,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -2857,7 +2974,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-org-chart-plugin",
-    "timestamp": "2026-11-23T00:31:10.810Z",
+    "timestamp": "2026-11-30T00:31:35.347Z",
     "metrics": {
       "stars": 1,
       "forks": 1,
@@ -2867,45 +2984,45 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 34238,
-      "repositoryAge": 886,
-      "lastActivity": 156,
+      "repositoryAge": 893,
+      "lastActivity": 163,
       "releaseCount": 1,
-      "totalReleaseDownloads": 80,
-      "latestReleaseDownloads": 80,
-      "viewsCount": 14,
+      "totalReleaseDownloads": 81,
+      "latestReleaseDownloads": 81,
+      "viewsCount": 12,
       "uniqueVisitors": 5,
       "latestRelease": "1.2.0",
-      "clonesCount": 7,
+      "clonesCount": 107,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
-      "downloadsTotal": 80,
+      "downloadsTotal": 81,
       "downloadRange": [
         {
           "day": "2024-07-11T15:40:36Z",
-          "downloads": 80,
+          "downloads": 81,
           "tagName": "1.2.0"
         }
       ],
       "assetTotalsByName": {
-        "orgchartplugin_zip": 80
+        "orgchartplugin_zip": 81
       },
       "assetReleaseSeries": {
         "orgchartplugin_zip": [
           {
             "tagName": "1.2.0",
             "day": "2024-07-11T15:40:36Z",
-            "downloads": 80
+            "downloads": 81
           }
         ]
       },
       "assetTotalsByParsedKey": {
-        "orgchartplugin_zip": 80
+        "orgchartplugin_zip": 81
       },
       "totalsByOs": {},
       "totalsByArch": {},
       "totalsByFormat": {
-        "zip": 80
+        "zip": 81
       },
       "totalsByVariant": {},
       "attributeReleaseSeries": {
@@ -2913,7 +3030,7 @@
         "arch": {},
         "format": {
           "zip": {
-            "1.2.0": 80
+            "1.2.0": 81
           }
         },
         "variant": {},
@@ -2930,7 +3047,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-non-employee-risk-management-splunk-addon",
-    "timestamp": "2026-11-23T00:31:10.888Z",
+    "timestamp": "2026-11-30T00:31:35.227Z",
     "metrics": {
       "stars": 1,
       "forks": 1,
@@ -2940,15 +3057,15 @@
       "closedIssues": 0,
       "language": "Python",
       "size": 8516,
-      "repositoryAge": 730,
-      "lastActivity": 156,
+      "repositoryAge": 737,
+      "lastActivity": 163,
       "releaseCount": 1,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
       "viewsCount": 1,
       "uniqueVisitors": 1,
       "latestRelease": "v1.0.0",
-      "clonesCount": 6,
+      "clonesCount": 17,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -2980,7 +3097,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-neovim-isc-plugin",
-    "timestamp": "2026-11-23T00:31:10.840Z",
+    "timestamp": "2026-11-30T00:31:35.165Z",
     "metrics": {
       "stars": 2,
       "forks": 2,
@@ -2990,15 +3107,15 @@
       "closedIssues": 0,
       "language": "TypeScript",
       "size": 863,
-      "repositoryAge": 255,
-      "lastActivity": 156,
+      "repositoryAge": 262,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 8,
-      "uniqueVisitors": 3,
+      "viewsCount": 1,
+      "uniqueVisitors": 1,
       "latestRelease": null,
-      "clonesCount": 11,
+      "clonesCount": 15,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -3024,7 +3141,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-motd-plugin",
-    "timestamp": "2026-11-23T00:31:10.797Z",
+    "timestamp": "2026-11-30T00:31:35.056Z",
     "metrics": {
       "stars": 4,
       "forks": 1,
@@ -3034,15 +3151,15 @@
       "closedIssues": 0,
       "language": "JavaScript",
       "size": 27237,
-      "repositoryAge": 941,
-      "lastActivity": 156,
+      "repositoryAge": 948,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 110,
-      "uniqueVisitors": 8,
+      "viewsCount": 167,
+      "uniqueVisitors": 11,
       "latestRelease": null,
-      "clonesCount": 26,
+      "clonesCount": 129,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -3068,7 +3185,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-log-level-modifier-plugin",
-    "timestamp": "2026-11-23T00:31:10.789Z",
+    "timestamp": "2026-11-30T00:31:35.299Z",
     "metrics": {
       "stars": 1,
       "forks": 2,
@@ -3078,15 +3195,15 @@
       "closedIssues": 0,
       "language": "HTML",
       "size": 585,
-      "repositoryAge": 829,
-      "lastActivity": 156,
+      "repositoryAge": 836,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 26,
-      "uniqueVisitors": 2,
+      "viewsCount": 2,
+      "uniqueVisitors": 1,
       "latestRelease": null,
-      "clonesCount": 10,
+      "clonesCount": 35,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -3112,7 +3229,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-isc-role-criteria-manager",
-    "timestamp": "2026-11-23T00:31:10.839Z",
+    "timestamp": "2026-11-30T00:31:35.283Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -3122,8 +3239,8 @@
       "closedIssues": 0,
       "language": null,
       "size": 398,
-      "repositoryAge": 174,
-      "lastActivity": 156,
+      "repositoryAge": 181,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
@@ -3156,7 +3273,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-isc-powershell-task-manager",
-    "timestamp": "2026-11-23T00:31:10.839Z",
+    "timestamp": "2026-11-30T00:31:35.080Z",
     "metrics": {
       "stars": 1,
       "forks": 1,
@@ -3166,57 +3283,13 @@
       "closedIssues": 0,
       "language": "PowerShell",
       "size": 527,
-      "repositoryAge": 773,
-      "lastActivity": 156,
+      "repositoryAge": 780,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 3,
+      "viewsCount": 4,
       "uniqueVisitors": 1,
-      "latestRelease": null,
-      "clonesCount": 8,
-      "topics": 0,
-      "license": "MIT License",
-      "defaultBranch": "main",
-      "downloadsTotal": 0,
-      "downloadRange": [],
-      "assetTotalsByName": {},
-      "assetReleaseSeries": {},
-      "assetTotalsByParsedKey": {},
-      "totalsByOs": {},
-      "totalsByArch": {},
-      "totalsByFormat": {},
-      "totalsByVariant": {},
-      "attributeReleaseSeries": {
-        "os": {},
-        "arch": {},
-        "format": {},
-        "variant": {},
-        "version": {}
-      },
-      "assetAttributesByKey": {}
-    }
-  },
-  {
-    "platform": "GitHub",
-    "name": "sailpoint-oss/colab-isc-extended-workflow-helper",
-    "timestamp": "2026-11-23T00:31:10.859Z",
-    "metrics": {
-      "stars": 1,
-      "forks": 2,
-      "watchers": 0,
-      "totalIssues": 0,
-      "openIssues": 0,
-      "closedIssues": 0,
-      "language": "Java",
-      "size": 659,
-      "repositoryAge": 430,
-      "lastActivity": 156,
-      "releaseCount": 0,
-      "totalReleaseDownloads": 0,
-      "latestReleaseDownloads": 0,
-      "viewsCount": 8,
-      "uniqueVisitors": 4,
       "latestRelease": null,
       "clonesCount": 9,
       "topics": 0,
@@ -3243,8 +3316,52 @@
   },
   {
     "platform": "GitHub",
+    "name": "sailpoint-oss/colab-isc-extended-workflow-helper",
+    "timestamp": "2026-11-30T00:31:35.026Z",
+    "metrics": {
+      "stars": 1,
+      "forks": 2,
+      "watchers": 0,
+      "totalIssues": 0,
+      "openIssues": 0,
+      "closedIssues": 0,
+      "language": "Java",
+      "size": 659,
+      "repositoryAge": 437,
+      "lastActivity": 163,
+      "releaseCount": 0,
+      "totalReleaseDownloads": 0,
+      "latestReleaseDownloads": 0,
+      "viewsCount": 2,
+      "uniqueVisitors": 2,
+      "latestRelease": null,
+      "clonesCount": 12,
+      "topics": 0,
+      "license": "MIT License",
+      "defaultBranch": "main",
+      "downloadsTotal": 0,
+      "downloadRange": [],
+      "assetTotalsByName": {},
+      "assetReleaseSeries": {},
+      "assetTotalsByParsedKey": {},
+      "totalsByOs": {},
+      "totalsByArch": {},
+      "totalsByFormat": {},
+      "totalsByVariant": {},
+      "attributeReleaseSeries": {
+        "os": {},
+        "arch": {},
+        "format": {},
+        "variant": {},
+        "version": {}
+      },
+      "assetAttributesByKey": {}
+    }
+  },
+  {
+    "platform": "GitHub",
     "name": "sailpoint-oss/colab-isc-credential-cycling",
-    "timestamp": "2026-11-23T00:31:10.986Z",
+    "timestamp": "2026-11-30T00:31:35.215Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -3254,13 +3371,13 @@
       "closedIssues": 0,
       "language": "C#",
       "size": 4102,
-      "repositoryAge": 842,
-      "lastActivity": 156,
+      "repositoryAge": 849,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 9,
-      "uniqueVisitors": 2,
+      "viewsCount": 13,
+      "uniqueVisitors": 3,
       "latestRelease": null,
       "clonesCount": 9,
       "topics": 0,
@@ -3288,25 +3405,25 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-isc-config-hub-history",
-    "timestamp": "2026-11-23T00:31:10.842Z",
+    "timestamp": "2026-11-30T00:31:35.169Z",
     "metrics": {
       "stars": 2,
-      "forks": 9,
+      "forks": 10,
       "watchers": 1,
       "totalIssues": 0,
       "openIssues": 0,
       "closedIssues": 0,
       "language": "JavaScript",
       "size": 454,
-      "repositoryAge": 234,
-      "lastActivity": 156,
+      "repositoryAge": 241,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 167,
-      "uniqueVisitors": 43,
+      "viewsCount": 174,
+      "uniqueVisitors": 26,
       "latestRelease": null,
-      "clonesCount": 17,
+      "clonesCount": 28,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -3332,7 +3449,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-isc-auto-loader",
-    "timestamp": "2026-11-23T00:31:10.859Z",
+    "timestamp": "2026-11-30T00:31:35.188Z",
     "metrics": {
       "stars": 0,
       "forks": 3,
@@ -3342,15 +3459,15 @@
       "closedIssues": 0,
       "language": null,
       "size": 398,
-      "repositoryAge": 712,
-      "lastActivity": 156,
+      "repositoryAge": 719,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
       "viewsCount": 2,
       "uniqueVisitors": 2,
       "latestRelease": null,
-      "clonesCount": 4,
+      "clonesCount": 19,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -3376,7 +3493,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-isc-PsAttributeSyncValidator",
-    "timestamp": "2026-11-23T00:31:10.838Z",
+    "timestamp": "2026-11-30T00:31:35.535Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -3386,15 +3503,15 @@
       "closedIssues": 0,
       "language": null,
       "size": 398,
-      "repositoryAge": 538,
-      "lastActivity": 156,
+      "repositoryAge": 545,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
       "viewsCount": 0,
       "uniqueVisitors": 0,
       "latestRelease": null,
-      "clonesCount": 4,
+      "clonesCount": 8,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -3420,7 +3537,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-iiqda-plugin-intellij",
-    "timestamp": "2026-11-23T00:31:10.897Z",
+    "timestamp": "2026-11-30T00:31:37.045Z",
     "metrics": {
       "stars": 0,
       "forks": 4,
@@ -3430,15 +3547,15 @@
       "closedIssues": 0,
       "language": "Java",
       "size": 465,
-      "repositoryAge": 886,
-      "lastActivity": 156,
+      "repositoryAge": 893,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 36,
-      "uniqueVisitors": 6,
+      "viewsCount": 16,
+      "uniqueVisitors": 4,
       "latestRelease": null,
-      "clonesCount": 7,
+      "clonesCount": 9,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -3464,7 +3581,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-iiqda",
-    "timestamp": "2026-11-23T00:31:10.856Z",
+    "timestamp": "2026-11-30T00:31:35.354Z",
     "metrics": {
       "stars": 6,
       "forks": 9,
@@ -3474,15 +3591,15 @@
       "closedIssues": 1,
       "language": "Java",
       "size": 54241,
-      "repositoryAge": 1154,
-      "lastActivity": 156,
+      "repositoryAge": 1161,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 38,
-      "uniqueVisitors": 23,
+      "viewsCount": 34,
+      "uniqueVisitors": 19,
       "latestRelease": null,
-      "clonesCount": 25,
+      "clonesCount": 233,
       "topics": 1,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -3508,7 +3625,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-iiq-roles-with-deleted-entitlements",
-    "timestamp": "2026-11-23T00:31:10.874Z",
+    "timestamp": "2026-11-30T00:31:35.089Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -3518,15 +3635,15 @@
       "closedIssues": 0,
       "language": null,
       "size": 398,
-      "repositoryAge": 443,
-      "lastActivity": 156,
+      "repositoryAge": 450,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
       "viewsCount": 0,
       "uniqueVisitors": 0,
       "latestRelease": null,
-      "clonesCount": 6,
+      "clonesCount": 15,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -3552,7 +3669,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-iiq-resilient-actions",
-    "timestamp": "2026-11-23T00:31:11.077Z",
+    "timestamp": "2026-11-30T00:31:35.774Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -3562,15 +3679,15 @@
       "closedIssues": 0,
       "language": null,
       "size": 401,
-      "repositoryAge": 528,
-      "lastActivity": 156,
+      "repositoryAge": 535,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
       "viewsCount": 0,
       "uniqueVisitors": 0,
       "latestRelease": null,
-      "clonesCount": 1,
+      "clonesCount": 10,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -3596,7 +3713,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-iiq-hbm-extension-template",
-    "timestamp": "2026-11-23T00:31:10.999Z",
+    "timestamp": "2026-11-30T00:31:35.152Z",
     "metrics": {
       "stars": 2,
       "forks": 3,
@@ -3606,15 +3723,15 @@
       "closedIssues": 0,
       "language": "Java",
       "size": 1770,
-      "repositoryAge": 942,
-      "lastActivity": 156,
+      "repositoryAge": 949,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
       "viewsCount": 2,
       "uniqueVisitors": 2,
       "latestRelease": null,
-      "clonesCount": 7,
+      "clonesCount": 10,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -3640,7 +3757,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-iiq-custom-loading-spinner",
-    "timestamp": "2026-11-23T00:31:11.279Z",
+    "timestamp": "2026-11-30T00:31:35.228Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -3650,45 +3767,45 @@
       "closedIssues": 0,
       "language": "JavaScript",
       "size": 404,
-      "repositoryAge": 684,
-      "lastActivity": 156,
+      "repositoryAge": 691,
+      "lastActivity": 163,
       "releaseCount": 1,
-      "totalReleaseDownloads": 8,
-      "latestReleaseDownloads": 8,
+      "totalReleaseDownloads": 9,
+      "latestReleaseDownloads": 9,
       "viewsCount": 0,
       "uniqueVisitors": 0,
       "latestRelease": "v1.0",
-      "clonesCount": 7,
+      "clonesCount": 10,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
-      "downloadsTotal": 8,
+      "downloadsTotal": 9,
       "downloadRange": [
         {
           "day": "2025-01-13T06:49:24Z",
-          "downloads": 8,
+          "downloads": 9,
           "tagName": "v1.0"
         }
       ],
       "assetTotalsByName": {
-        "custom_zip": 8
+        "custom_zip": 9
       },
       "assetReleaseSeries": {
         "custom_zip": [
           {
             "tagName": "v1.0",
             "day": "2025-01-13T06:49:24Z",
-            "downloads": 8
+            "downloads": 9
           }
         ]
       },
       "assetTotalsByParsedKey": {
-        "custom_zip": 8
+        "custom_zip": 9
       },
       "totalsByOs": {},
       "totalsByArch": {},
       "totalsByFormat": {
-        "zip": 8
+        "zip": 9
       },
       "totalsByVariant": {},
       "attributeReleaseSeries": {
@@ -3696,7 +3813,7 @@
         "arch": {},
         "format": {
           "zip": {
-            "v1.0": 8
+            "v1.0": 9
           }
         },
         "variant": {},
@@ -3713,7 +3830,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-identitynow-azure-sentinel",
-    "timestamp": "2026-11-23T00:31:10.938Z",
+    "timestamp": "2026-11-30T00:31:35.186Z",
     "metrics": {
       "stars": 0,
       "forks": 2,
@@ -3723,15 +3840,15 @@
       "closedIssues": 0,
       "language": "Python",
       "size": 8941,
-      "repositoryAge": 1146,
-      "lastActivity": 156,
+      "repositoryAge": 1153,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 0,
-      "uniqueVisitors": 0,
+      "viewsCount": 2,
+      "uniqueVisitors": 2,
       "latestRelease": null,
-      "clonesCount": 8,
+      "clonesCount": 12,
       "topics": 1,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -3757,7 +3874,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-identity-photos-plugin",
-    "timestamp": "2026-11-23T00:31:10.908Z",
+    "timestamp": "2026-11-30T00:31:35.306Z",
     "metrics": {
       "stars": 0,
       "forks": 0,
@@ -3767,15 +3884,15 @@
       "closedIssues": 0,
       "language": null,
       "size": 398,
-      "repositoryAge": 839,
-      "lastActivity": 156,
+      "repositoryAge": 846,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
       "viewsCount": 0,
       "uniqueVisitors": 0,
       "latestRelease": null,
-      "clonesCount": 4,
+      "clonesCount": 16,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -3801,7 +3918,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-identity-details-tweaks-plugin",
-    "timestamp": "2026-11-23T00:31:10.996Z",
+    "timestamp": "2026-11-30T00:31:35.266Z",
     "metrics": {
       "stars": 3,
       "forks": 2,
@@ -3811,23 +3928,23 @@
       "closedIssues": 0,
       "language": "JavaScript",
       "size": 433,
-      "repositoryAge": 1011,
-      "lastActivity": 156,
+      "repositoryAge": 1018,
+      "lastActivity": 163,
       "releaseCount": 2,
-      "totalReleaseDownloads": 13,
+      "totalReleaseDownloads": 14,
       "latestReleaseDownloads": 0,
-      "viewsCount": 2,
-      "uniqueVisitors": 2,
+      "viewsCount": 0,
+      "uniqueVisitors": 0,
       "latestRelease": "v2.0",
-      "clonesCount": 9,
+      "clonesCount": 12,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
-      "downloadsTotal": 13,
+      "downloadsTotal": 14,
       "downloadRange": [
         {
           "day": "2024-02-21T11:25:15Z",
-          "downloads": 13,
+          "downloads": 14,
           "tagName": "v1.0"
         },
         {
@@ -3837,24 +3954,24 @@
         }
       ],
       "assetTotalsByName": {
-        "identitydetailstweaks_zip": 13
+        "identitydetailstweaks_zip": 14
       },
       "assetReleaseSeries": {
         "identitydetailstweaks_zip": [
           {
             "tagName": "v1.0",
             "day": "2024-02-21T11:25:15Z",
-            "downloads": 13
+            "downloads": 14
           }
         ]
       },
       "assetTotalsByParsedKey": {
-        "identitydetailstweaks_zip": 13
+        "identitydetailstweaks_zip": 14
       },
       "totalsByOs": {},
       "totalsByArch": {},
       "totalsByFormat": {
-        "zip": 13
+        "zip": 14
       },
       "totalsByVariant": {},
       "attributeReleaseSeries": {
@@ -3862,7 +3979,7 @@
         "arch": {},
         "format": {
           "zip": {
-            "v1.0": 13
+            "v1.0": 14
           }
         },
         "variant": {},
@@ -3879,7 +3996,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-file-upload-utility-automation-scripts",
-    "timestamp": "2026-11-23T00:31:11.015Z",
+    "timestamp": "2026-11-30T00:31:35.090Z",
     "metrics": {
       "stars": 1,
       "forks": 3,
@@ -3889,15 +4006,15 @@
       "closedIssues": 0,
       "language": "PowerShell",
       "size": 406,
-      "repositoryAge": 794,
-      "lastActivity": 156,
+      "repositoryAge": 801,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 0,
-      "uniqueVisitors": 0,
+      "viewsCount": 16,
+      "uniqueVisitors": 1,
       "latestRelease": null,
-      "clonesCount": 7,
+      "clonesCount": 26,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -3923,7 +4040,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-file-upload-utility",
-    "timestamp": "2026-11-23T00:31:10.984Z",
+    "timestamp": "2026-11-30T00:31:35.253Z",
     "metrics": {
       "stars": 6,
       "forks": 7,
@@ -3933,50 +4050,50 @@
       "closedIssues": 2,
       "language": "Java",
       "size": 460,
-      "repositoryAge": 1153,
-      "lastActivity": 156,
+      "repositoryAge": 1160,
+      "lastActivity": 163,
       "releaseCount": 2,
-      "totalReleaseDownloads": 2374,
-      "latestReleaseDownloads": 1574,
-      "viewsCount": 64,
-      "uniqueVisitors": 30,
+      "totalReleaseDownloads": 2382,
+      "latestReleaseDownloads": 1581,
+      "viewsCount": 63,
+      "uniqueVisitors": 31,
       "latestRelease": "file-upload-utility-4.1.0",
-      "clonesCount": 18,
+      "clonesCount": 26,
       "topics": 1,
       "license": "MIT License",
       "defaultBranch": "main",
-      "downloadsTotal": 2374,
+      "downloadsTotal": 2382,
       "downloadRange": [
         {
           "day": "2024-05-01T16:36:27Z",
-          "downloads": 800,
+          "downloads": 801,
           "tagName": "file-upload-utility-4.0.0"
         },
         {
           "day": "2024-09-11T02:56:25Z",
-          "downloads": 1574,
+          "downloads": 1581,
           "tagName": "file-upload-utility-4.1.0"
         }
       ],
       "assetTotalsByName": {
-        "sailpoint": 2374
+        "sailpoint": 2382
       },
       "assetReleaseSeries": {
         "sailpoint": [
           {
             "tagName": "file-upload-utility-4.1.0",
             "day": "2024-09-11T02:56:25Z",
-            "downloads": 1574
+            "downloads": 1581
           },
           {
             "tagName": "file-upload-utility-4.0.0",
             "day": "2024-05-01T16:36:27Z",
-            "downloads": 800
+            "downloads": 801
           }
         ]
       },
       "assetTotalsByParsedKey": {
-        "sailpoint": 2374
+        "sailpoint": 2382
       },
       "totalsByOs": {},
       "totalsByArch": {},
@@ -3999,7 +4116,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-events-dashboard-plugin",
-    "timestamp": "2026-11-23T00:31:10.864Z",
+    "timestamp": "2026-11-30T00:31:35.330Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -4009,45 +4126,45 @@
       "closedIssues": 0,
       "language": "Java",
       "size": 548,
-      "repositoryAge": 515,
-      "lastActivity": 156,
+      "repositoryAge": 522,
+      "lastActivity": 163,
       "releaseCount": 1,
-      "totalReleaseDownloads": 41,
-      "latestReleaseDownloads": 41,
+      "totalReleaseDownloads": 42,
+      "latestReleaseDownloads": 42,
       "viewsCount": 0,
       "uniqueVisitors": 0,
       "latestRelease": "v1.0",
-      "clonesCount": 2,
+      "clonesCount": 9,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
-      "downloadsTotal": 41,
+      "downloadsTotal": 42,
       "downloadRange": [
         {
           "day": "2025-07-18T04:57:05Z",
-          "downloads": 41,
+          "downloads": 42,
           "tagName": "v1.0"
         }
       ],
       "assetTotalsByName": {
-        "eventsdashboardplugin_zip": 41
+        "eventsdashboardplugin_zip": 42
       },
       "assetReleaseSeries": {
         "eventsdashboardplugin_zip": [
           {
             "tagName": "v1.0",
             "day": "2025-07-18T04:57:05Z",
-            "downloads": 41
+            "downloads": 42
           }
         ]
       },
       "assetTotalsByParsedKey": {
-        "eventsdashboardplugin_zip": 41
+        "eventsdashboardplugin_zip": 42
       },
       "totalsByOs": {},
       "totalsByArch": {},
       "totalsByFormat": {
-        "zip": 41
+        "zip": 42
       },
       "totalsByVariant": {},
       "attributeReleaseSeries": {
@@ -4055,7 +4172,7 @@
         "arch": {},
         "format": {
           "zip": {
-            "v1.0": 41
+            "v1.0": 42
           }
         },
         "variant": {},
@@ -4072,7 +4189,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-connector-configurations",
-    "timestamp": "2026-11-23T00:31:10.878Z",
+    "timestamp": "2026-11-30T00:31:35.124Z",
     "metrics": {
       "stars": 0,
       "forks": 1,
@@ -4082,15 +4199,15 @@
       "closedIssues": 0,
       "language": null,
       "size": 401,
-      "repositoryAge": 886,
-      "lastActivity": 156,
+      "repositoryAge": 893,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
       "viewsCount": 5,
       "uniqueVisitors": 1,
       "latestRelease": null,
-      "clonesCount": 5,
+      "clonesCount": 18,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -4116,7 +4233,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/colab-community-rest-api-plugin",
-    "timestamp": "2026-11-23T00:31:10.925Z",
+    "timestamp": "2026-11-30T00:31:35.117Z",
     "metrics": {
       "stars": 2,
       "forks": 6,
@@ -4126,15 +4243,15 @@
       "closedIssues": 0,
       "language": "Java",
       "size": 643,
-      "repositoryAge": 886,
-      "lastActivity": 156,
+      "repositoryAge": 893,
+      "lastActivity": 163,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 32,
-      "uniqueVisitors": 7,
+      "viewsCount": 44,
+      "uniqueVisitors": 12,
       "latestRelease": null,
-      "clonesCount": 12,
+      "clonesCount": 98,
       "topics": 0,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -4155,123 +4272,6 @@
         "version": {}
       },
       "assetAttributesByKey": {}
-    }
-  },
-  {
-    "platform": "GitHub",
-    "name": "sailpoint-oss/colab-announcement-plugin",
-    "timestamp": "2026-11-23T00:31:10.985Z",
-    "metrics": {
-      "stars": 4,
-      "forks": 0,
-      "watchers": 0,
-      "totalIssues": 0,
-      "openIssues": 0,
-      "closedIssues": 0,
-      "language": "CSS",
-      "size": 440,
-      "repositoryAge": 1047,
-      "lastActivity": 156,
-      "releaseCount": 5,
-      "totalReleaseDownloads": 316,
-      "latestReleaseDownloads": 155,
-      "viewsCount": 2,
-      "uniqueVisitors": 2,
-      "latestRelease": "v3.1",
-      "clonesCount": 5,
-      "topics": 0,
-      "license": "MIT License",
-      "defaultBranch": "main",
-      "downloadsTotal": 316,
-      "downloadRange": [
-        {
-          "day": "2024-01-11T16:01:07Z",
-          "downloads": 9,
-          "tagName": "v1.0"
-        },
-        {
-          "day": "2024-01-12T06:50:11Z",
-          "downloads": 11,
-          "tagName": "v1.0.1"
-        },
-        {
-          "day": "2024-01-25T13:54:07Z",
-          "downloads": 116,
-          "tagName": "v2.0"
-        },
-        {
-          "day": "2024-05-12T09:34:14Z",
-          "downloads": 25,
-          "tagName": "v3.0"
-        },
-        {
-          "day": "2024-05-17T18:30:18Z",
-          "downloads": 155,
-          "tagName": "v3.1"
-        }
-      ],
-      "assetTotalsByName": {
-        "announcement_zip": 316
-      },
-      "assetReleaseSeries": {
-        "announcement_zip": [
-          {
-            "tagName": "v3.1",
-            "day": "2024-05-17T18:30:18Z",
-            "downloads": 155
-          },
-          {
-            "tagName": "v3.0",
-            "day": "2024-05-12T09:34:14Z",
-            "downloads": 25
-          },
-          {
-            "tagName": "v2.0",
-            "day": "2024-01-25T13:54:07Z",
-            "downloads": 116
-          },
-          {
-            "tagName": "v1.0.1",
-            "day": "2024-01-12T06:50:11Z",
-            "downloads": 11
-          },
-          {
-            "tagName": "v1.0",
-            "day": "2024-01-11T16:01:07Z",
-            "downloads": 9
-          }
-        ]
-      },
-      "assetTotalsByParsedKey": {
-        "announcement_zip": 316
-      },
-      "totalsByOs": {},
-      "totalsByArch": {},
-      "totalsByFormat": {
-        "zip": 316
-      },
-      "totalsByVariant": {},
-      "attributeReleaseSeries": {
-        "os": {},
-        "arch": {},
-        "format": {
-          "zip": {
-            "v3.1": 155,
-            "v3.0": 25,
-            "v2.0": 116,
-            "v1.0.1": 11,
-            "v1.0": 9
-          }
-        },
-        "variant": {},
-        "version": {}
-      },
-      "assetAttributesByKey": {
-        "announcement_zip": {
-          "project": "Announcement",
-          "format": "zip"
-        }
-      }
     }
   }
 ]
